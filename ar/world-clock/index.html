@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="عالم Clock — حالي وقت في 24 Major مدن Live | Loona Calculators">
 <meta name="twitter:description" content="مجاني live عالم clock: حالي محلي وقت وتاريخ في 24 major مدن بما في ذلك لندن، نيويورك، دبي، كراتشي وطوكيو، updating كل ثانية via المناطق الزمنية.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona عالم Clock","url":"https://calculators.loonaautomation.com/ar/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona عالم Clock","url":"https://calculators.loonaautomation.com/ar/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ar/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف يفعل عالم clock stay دقيق؟","acceptedAnswer":{"@type":"Answer","text":"إنه اقرأ device clock مرة لكل ثانية ويحوّل ذلك instant إلى كل مدينة IANA المنطقة الزمنية باستخدام Intl API built إلى browser. الالمنطقة الزمنية قواعد، بما في ذلك daylight توفير، يأتي من نفس database operating أنظمة استخدم."}},{"@type":"Question","name":"لماذا يمكن التاريخ يكون مختلف في آخر مدينة؟","acceptedAnswer":{"@type":"Answer","text":"لأن اليوم boundary موقع بين مدن: عندما إنه early صباح في Auckland إنه لا يزال السابق afternoon في لوس أنجلوس. كل card therefore يعرض المدينة الخاص به تاريخ بالإضافة إلى وقت."}},{"@type":"Question","name":"هذا نفس بوصفه المنطقة الزمنية محول في Loona ساعات؟","acceptedAnswer":{"@type":"Answer","text":"لا. ذلك أداة يحوّل واحد chosen وقت بين اثنان zones. هذا صفحة live board حالي مرات في 24 مدن عند glance. existing حاسبة الوقت في هذا موقع اجمع واطرح durations — مختلف الوظائف مجددًا."}},{"@type":"Question","name":"ما إذا وقت انظر خاطئ؟","acceptedAnswer":{"@type":"Answer","text":"تحقق device clock الأول — تحويل دقيق، لكن هم ابدأ من device حالي instant. Browsers احصل المنطقة الزمنية قواعد من operating system، لذلك احتفظ إنه updated."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ar/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>حاسبات</span></div>
 <nav>
 <a href="../">الرئيسية</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ar/">Loona Automation</a>
 <a href="../about.html">من نحن</a>
 <a href="../contact.html">اتصل بنا</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>كيف يعمل — الصيغة</h2>
 <p>كل card يحوّل واحد instant — حالي وقت من device — إلى المنطقة الزمنية مع built-in <strong>Intl. DateTimeFormat</strong> API وIANA zone اسم (على سبيل المثال <em>Asia / كراتشي</em>). UTC offset المعروض بواسطة كل zone whatever ذلك zone observes في ذلك تاريخ، لذلك صيف وشتاء offsets (daylight توفير) مطبق automatically. <strong>محلي وقت = UTC instant + zone offset في ذلك تاريخ.</strong></p>
-<p>تحويل محدد moment بدلاً من؟ <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Timestamp محول في Loona Developer أدوات</a> يحوّل يونكس timestamps إلى human تواريخ ورجوعًا — هذا موقع deliberately يفعل لا duplicate إنه.</p>
+<p>تحويل محدد moment بدلاً من؟ <a href="https://loonaautomation.com/ar/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Timestamp محول في Loona Developer أدوات</a> يحوّل يونكس timestamps إلى human تواريخ ورجوعًا — هذا موقع deliberately يفعل لا duplicate إنه.</p>
 <h3>مثال محلول</h3><div class="exbox"><p><strong>Instant:</strong> 15 Jan 2026، 12: 00: 00 UTC.</p><p><strong>خطوات:</strong> لندن observes GMT (UTC + 0) في يناير → 12: 00. كراتشي UTC + 5 كل سنة → 17: 00. دبي UTC + 4 → 16: 00. نيويورك observes EST (UTC − 5) في يناير → 07: 00. طوكيو UTC + 9 → 21: 00.</p><p><strong>نتيجة:</strong> واحد instant المعروض كما <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> across خمسة مدن.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">محول هجري تاريخ</a></li>
 <li><a href="../emi-calculator/">حاسبة EMI &amp; قرض</a></li></ul></div>
 <div><h4>أكثر Loona أدوات</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR رموز</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI Assistant</a></li>
-<li><a href="https://loonaautomation.github.io/">كل Loona أدوات</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/ar/">Loona QR رموز</a></li>
+<li><a href="https://image.loonaautomation.com/ar/">Loona Image Compressor</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI Assistant</a></li>
+<li><a href="https://loonaautomation.com/ar/">كل Loona أدوات</a></li><li><a href="https://hours.loonaautomation.com/ar/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/ar/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/ar/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">من نحن</a></li>
 <li><a href="../contact.html">اتصل بنا</a></li>
 <li><a href="../privacy-policy.html">سياسة الخصوصية</a></li>
 <li><a href="../terms.html">مدة استخدم</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — <a href="https://loonaautomation.github.io/">Loona Automation</a> project. مجانية عبر الإنترنت حاسبات، دون تسجيل. الاتصال: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
+<div class="bar">© 2026 Loona Calculators — <a href="https://loonaautomation.com/ar/">Loona Automation</a> project. مجانية عبر الإنترنت حاسبات، دون تسجيل. الاتصال: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
 
