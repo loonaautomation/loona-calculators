@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="একমুখী ANOVA ক্যালকুলেটর — দলীয় ডেটা থেকে F পরিসংখ্যান ও P-মান | Loona">
 <meta name="twitter:description" content="বিনামূল্যে one-way ANOVA ক্যালকুলেটর: বর্গের যোগফল, F পরিসংখ্যান, স্বাধীনতার মাত্রা ও p-মান পেতে প্রতিটি গ্রুপের সংখ্যা তার নিজের লাইনে লিখুন, গ্রুপ গড়সহ।">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona ওয়ান-ওয়ে ANOVA ক্যালকুলেটর","url":"https://calculators.loonaautomation.com/bn/anova-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona ওয়ান-ওয়ে ANOVA ক্যালকুলেটর","url":"https://calculators.loonaautomation.com/bn/anova-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/bn/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"কেবল কয়েকটি t-টেস্ট চালালেই হয় না কেন?","acceptedAnswer":{"@type":"Answer","text":"প্রতিটি t-টেস্টের নিজস্ব মিথ্যা-ধনাত্মক ঝুঁকি থাকে; তিনটি গ্রুপ মানে তিনটি টেস্ট এবং α = 0.05-এ 5%-এর বদলে মোটামুটি 14% ফ্যামিলি-ওয়াইজ ত্রুটির হার। ANOVA প্রথমে একটি সামগ্রিক টেস্ট দিয়ে তা নিয়ন্ত্রণ করে।"}},{"@type":"Question","name":"একটি সার্থক ANOVA আমাকে কী বলে — এবং কী বলে না?","acceptedAnswer":{"@type":"Answer","text":"এটি বলে অন্তত একটি দলের গড় অন্যগুলোর থেকে আলাদা, তবে কোন জোড়াগুলো আলাদা তা বলে না। জোড়া অনুযায়ী বিস্তারিত জানতে পোস্ট-হক তুলনা (যেমন Tukey's HSD) দিয়ে অনুসরণ করুন।"}},{"@type":"Question","name":"এর নিচে কোন অনুমান রয়েছে?","acceptedAnswer":{"@type":"Answer","text":"স্বাধীন পর্যবেক্ষণ, প্রতিটি দলের মধ্যে মোটামুটি স্বাভাবিক তথ্য, এবং দলগুলো জুড়ে একই ধরনের ভ্যারিয়ান্স (হোমোসিডাস্টিসিটি)। অত্যন্ত অসম বিস্তার বা তীব্র বক্রতা থাকলে Welch's ANOVA বা Kruskal–Wallis-এর মতো বিকল্প প্রয়োজন হয়।"}},{"@type":"Question","name":"সহজ ভাষায় SS-between ও SS-within কী?","acceptedAnswer":{"@type":"Answer","text":"SS-within দিয়ে মাপা হয় প্রতিটি ব্যক্তি নিজের দলের গড় থেকে কতটা ছড়িয়ে আছেন (গোলমাল)। SS-between দিয়ে মাপা হয় দলের গড়গুলো সামগ্রিক গড় থেকে কতটা ছড়িয়ে আছে (সংকেত, দলের আকার দিয়ে মাপা)। F হলো স্বাধীনতার মাত্রা অনুযায়ী সমন্বয়ের পর সংকেত ও গোলমালের অনুপাত।"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/bn/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>ক্যালকুলেটরসমূহ</span></div>
 <nav>
 <a href="../">হোম</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/bn/">Loona Automation</a>
 <a href="../about.html">About</a>
 <a href="../contact.html">যোগাযোগ</a>
 </nav>
@@ -175,17 +175,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">হিজরি তারিখ কনভার্টার</a></li>
 <li><a href="../emi-calculator/">EMI ও ঋণ ক্যালকুলেটর</a></li></ul></div>
 <div><h4>আরও Loona টুল</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR কোড</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona ছবি সংকোচক</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI সহকারী</a></li>
-<li><a href="https://loonaautomation.github.io/">সব Loona Tools</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/bn/">Loona QR কোড</a></li>
+<li><a href="https://image.loonaautomation.com/bn/">Loona ছবি সংকোচক</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI সহকারী</a></li>
+<li><a href="https://loonaautomation.com/bn/">সব Loona Tools</a></li><li><a href="https://hours.loonaautomation.com/bn/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/bn/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/bn/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">About</a></li>
 <li><a href="../contact.html">যোগাযোগ</a></li>
 <li><a href="../privacy-policy.html">গোপনীয়তা নীতি</a></li>
 <li><a href="../terms.html">ব্যবহারের শর্তাবলি</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — একটি <a href="https://loonaautomation.github.io/">Loona Automation</a> প্রকল্প। ফ্রি অনলাইন ক্যালকুলেটর, সাইনআপ নেই।
+<div class="bar">© 2026 Loona Calculators — একটি <a href="https://loonaautomation.com/bn/">Loona Automation</a> প্রকল্প। ফ্রি অনলাইন ক্যালকুলেটর, সাইনআপ নেই।
 যোগাযোগ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
