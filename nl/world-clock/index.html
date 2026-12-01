@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Wereldklok — Huidige tijd in 24 grote steden live | Loona Calculators">
 <meta name="twitter:description" content="Gratis live wereldklok: de huidige lokale tijd en datum in 24 grote steden, waaronder Londen, New York, Dubai, Karachi en Tokio, elke seconde bijgewerkt via de tijdzones.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Wereldklok","url":"https://calculators.loonaautomation.com/nl/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Wereldklok","url":"https://calculators.loonaautomation.com/nl/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/nl/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hoe blijft de wereldklok nauwkeurig?","acceptedAnswer":{"@type":"Answer","text":"Het leest één keer per seconde de klok van je apparaat en rekent dat moment om naar de IANA-tijdzone van elke stad met de Intl-API die in je browser is ingebouwd. De tijdzoneregels, inclusief zomertijd, komen uit dezelfde database die besturingssystemen gebruiken."}},{"@type":"Question","name":"Waarom kan de datum in een andere stad anders zijn?","acceptedAnswer":{"@type":"Answer","text":"Omdat de datumgrens tussen steden ligt: wanneer het in Auckland vroege ochtend is, is het in Los Angeles nog de vorige middag. Elke kaart toont daarom zowel de eigen datum van de stad als haar tijd."}},{"@type":"Question","name":"Is dit hetzelfde als de Time Zone Converter op Loona Hours?","acceptedAnswer":{"@type":"Answer","text":"Nee. Die tool rekent één gekozen tijd om tussen twee zones. Deze pagina is een live overzicht van de huidige tijden in 24 steden in één oogopslag. De bestaande Tijdcalculator op deze site telt tijdsduren op en trekt ze af — weer een andere taak."}},{"@type":"Question","name":"Wat als een tijd verkeerd lijkt?","acceptedAnswer":{"@type":"Answer","text":"Controleer eerst de klok van je apparaat — de omrekeningen zijn exact, maar ze gaan uit van het huidige moment op je apparaat. Browsers halen de tijdzoneregels uit je besturingssysteem, dus houd dat up-to-date."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/nl/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Rekenmachines</span></div>
 <nav>
 <a href="../">Home</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/nl/">Loona Automation</a>
 <a href="../about.html">Over ons</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Hoe het werkt — de formule</h2>
 <p>Elke kaart rekent één moment — de huidige tijd van je apparaat — om naar een tijdzone met de ingebouwde <strong>Intl.DateTimeFormat</strong> API en de IANA-zonenaam (bijvoorbeeld <em>Asia/Karachi</em>). De UTC-afwijking die bij elke zone staat, is de afwijking die die zone op die datum werkelijk aanhoudt, zodat de zomer- en winterstand (zomertijd) automatisch wordt toegepast. <strong>Lokale tijd = UTC-moment + de offset van de zone op die datum.</strong></p>
-<p>Reken je liever een specifiek moment om? De <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Timestamp Converter op Loona Developer Tools</a> rekent Unix-tijdstempels om naar menselijke datums en terug — deze site dupliceert dat bewust niet.</p>
+<p>Reken je liever een specifiek moment om? De <a href="https://loonaautomation.com/nl/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Timestamp Converter op Loona Developer Tools</a> rekent Unix-tijdstempels om naar menselijke datums en terug — deze site dupliceert dat bewust niet.</p>
 <h3>Uitgewerkt voorbeeld</h3><div class="exbox"><p><strong>Moment:</strong> 15 jan 2026, 12:00:00 UTC.</p><p><strong>Stappen:</strong> Londen hanteert in januari GMT (UTC+0) → 12:00. Karachi is het hele jaar UTC+5 → 17:00. Dubai is UTC+4 → 16:00. New York hanteert in januari EST (UTC−5) → 07:00. Tokio is UTC+9 → 21:00.</p><p><strong>Resultaat:</strong> Eén moment weergegeven als <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> over de vijf steden.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Hijri-datumconverter</a></li>
 <li><a href="../emi-calculator/">EMI- en leningcalculator</a></li></ul></div>
 <div><h4>Meer Loona Tools</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR-codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI-assistent</a></li>
-<li><a href="https://loonaautomation.github.io/">Alle Loona-tools</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/nl/">Loona QR-codes</a></li>
+<li><a href="https://image.loonaautomation.com/nl/">Loona Image Compressor</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI-assistent</a></li>
+<li><a href="https://loonaautomation.com/nl/">Alle Loona-tools</a></li><li><a href="https://hours.loonaautomation.com/nl/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/nl/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/nl/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Over ons</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Privacybeleid</a></li>
 <li><a href="../terms.html">Gebruiksvoorwaarden</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.github.io/">Loona Automation</a> project. Gratis online calculators, geen aanmelding nodig.
+<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.com/nl/">Loona Automation</a> project. Gratis online calculators, geen aanmelding nodig.
 Contact: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
