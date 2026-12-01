@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="푸아송 분포 계산기 — 사건에 대한 P(X=k) 및 누적 | Loona">
 <meta name="twitter:description" content="무료 푸아송 분포 계산기: 평균 비율 람다가 주어졌을 때 정확히 k개 사건, 최대 k개, 최소 k개 확률. 통화, 도착, 결함, 드문 사건용.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 푸아송 분포 계산기","url":"https://calculators.loonaautomation.com/ko/poisson-distribution-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona 오토메이션","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 푸아송 분포 계산기","url":"https://calculators.loonaautomation.com/ko/poisson-distribution-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona 오토메이션","url":"https://loonaautomation.com/ko/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"푸아송 모델은 언제 옳은가요?","acceptedAnswer":{"@type":"Answer","text":"사건이 대략 일정한 평균 비율로 독립적으로 일어나고 고정 기간 안에서 그것들을 셀 때 — 도착, 통화, 페이지당 오타, 붕괴 셈. 사건이 뭉치거나 비율이 크게 흔들리면, 모델은 극단을 과소평가해요."}},{"@type":"Question","name":"생리가 바뀌면요?","acceptedAnswer":{"@type":"Answer","text":"기간으로 λ를 조정하세요: 시간당 3통화는 두 시간당 λ = 6이고 분당 λ = 0.05예요. 분포는 선택한 기간의 비율만 봐요."}},{"@type":"Question","name":"누적 값은 어떻게 계산돼요?","acceptedAnswer":{"@type":"Answer","text":"k까지의 정확한 항 P(X = i)를 합산해서요 — 근사 없이요 — 그리고 P(X ≥ k) = 1 − P(X ≤ k − 1)예요."}},{"@type":"Question","name":"푸아송 분포의 평균과 분산은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"둘 다 λ와 같아요. 그 등식은 실제 데이터에 대한 빠른 현실 점검이에요: 분산이 평균보다 훨씬 크면(과분산), 푸아송이 맞지 않을 수 있어요."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona 오토메이션",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ko/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>계산기</span></div>
 <nav>
 <a href="../">홈</a>
-<a href="https://loonaautomation.github.io/">Loona 오토메이션</a>
+<a href="https://loonaautomation.com/ko/">Loona 오토메이션</a>
 <a href="../about.html">정보</a>
 <a href="../contact.html">연락처</a>
 </nav>
@@ -174,17 +174,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">히즈리 날짜 변환기</a></li>
 <li><a href="../emi-calculator/">EMI & 대출 계산기</a></li></ul></div>
 <div><h4>더 많은 Loona 도구</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR 코드</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 이미지 압축 도구</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI 어시스턴트</a></li>
-<li><a href="https://loonaautomation.github.io/">모든 Loona 도구</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/ko/">Loona QR 코드</a></li>
+<li><a href="https://image.loonaautomation.com/ko/">Loona 이미지 압축 도구</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI 어시스턴트</a></li>
+<li><a href="https://loonaautomation.com/ko/">모든 Loona 도구</a></li><li><a href="https://hours.loonaautomation.com/ko/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/ko/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/ko/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona 계산기</h4><ul>
 <li><a href="../about.html">정보</a></li>
 <li><a href="../contact.html">연락처</a></li>
 <li><a href="../privacy-policy.html">개인정보 처리방침</a></li>
 <li><a href="../terms.html">이용 약관</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.github.io/">Loona 오토메이션</a> 프로젝트. 무료 온라인 계산기, 가입 없음.\n연락처: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
+<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.com/ko/">Loona 오토메이션</a> 프로젝트. 무료 온라인 계산기, 가입 없음.\n연락처: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
 /*TESTABLE_START*/
