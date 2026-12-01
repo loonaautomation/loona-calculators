@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Jam Dunia — Waktu Saat Ini di 24 Kota Besar secara Langsung | Loona Calculators">
 <meta name="twitter:description" content="Jam dunia langsung gratis: waktu dan tanggal lokal saat ini di 24 kota besar termasuk London, New York, Dubai, Karachi, dan Tokyo, diperbarui setiap detik melalui zona waktu.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Jam Dunia","url":"https://calculators.loonaautomation.com/id/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Jam Dunia","url":"https://calculators.loonaautomation.com/id/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/id/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana jam dunia tetap akurat?","acceptedAnswer":{"@type":"Answer","text":"Alat ini membaca jam perangkat Anda sekali per detik dan mengubah momen tersebut ke zona waktu IANA setiap kota menggunakan Intl API yang terpasang di browser Anda. Aturan zona waktu, termasuk waktu musim panas, berasal dari basis data yang sama yang digunakan sistem operasi."}},{"@type":"Question","name":"Mengapa tanggalnya bisa berbeda di kota lain?","acceptedAnswer":{"@type":"Answer","text":"Karena batas hari berada di antara kota-kota: ketika pagi hari di Auckland, masih sore hari sebelumnya di Los Angeles. Setiap kartu karenanya menunjukkan tanggal kota itu sendiri beserta waktunya."}},{"@type":"Question","name":"Apakah ini sama dengan Konverter Zona Waktu di Loona Hours?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Alat itu mengonversi satu waktu pilihan antara dua zona. Halaman ini adalah papan langsung waktu saat ini di 24 kota dalam sekali pandang. Kalkulator Waktu yang sudah ada di situs ini menambah dan mengurangi durasi — pekerjaan yang berbeda lagi."}},{"@type":"Question","name":"Bagaimana jika suatu waktu terlihat salah?","acceptedAnswer":{"@type":"Answer","text":"Periksa jam perangkat Anda terlebih dahulu — konversinya tepat, tetapi dimulai dari momen perangkat Anda saat ini. Peramban mendapatkan aturan zona waktu dari sistem operasi Anda, jadi jaga agar tetap diperbarui."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/id/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Kalkulator</span></div>
 <nav>
 <a href="../">Beranda</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/id/">Loona Automation</a>
 <a href="../about.html">Tentang</a>
 <a href="../contact.html">Kontak</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Cara kerjanya — rumusnya</h2>
 <p>Setiap kartu mengubah satu saat — waktu saat ini dari perangkat Anda — menjadi zona waktu dengan bawaan <strong>Intl.DateTimeFormat</strong> API dan nama zona IANA (misalnya <em>Asia/Karachi</em>). Selisih UTC yang ditampilkan setiap zona adalah selisih yang berlaku di zona tersebut pada tanggal itu, jadi selisih musim panas dan musim dingin (waktu musim panas) diterapkan secara otomatis. <strong>Waktu setempat = momen UTC + selisih zona pada tanggal tersebut.</strong></p>
-<p>Mengonversi momen tertentu sebagai gantinya? Ini <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Konverter Cap Waktu di Loona Developer Tools</a> mengubah stempel waktu Unix menjadi tanggal yang dapat dibaca manusia dan sebaliknya — situs ini sengaja tidak menggandakannya.</p>
+<p>Mengonversi momen tertentu sebagai gantinya? Ini <a href="https://loonaautomation.com/id/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Konverter Cap Waktu di Loona Developer Tools</a> mengubah stempel waktu Unix menjadi tanggal yang dapat dibaca manusia dan sebaliknya — situs ini sengaja tidak menggandakannya.</p>
 <h3>Contoh pengerjaan</h3><div class="exbox"><p><strong>Instan:</strong> 15 Jan 2026, 12:00:00 UTC.</p><p><strong>Langkah:</strong> London menggunakan GMT (UTC+0) pada bulan Januari → 12:00. Karachi berada di UTC+5 sepanjang tahun → 17:00. Dubai berada di UTC+4 → 16:00. New York menggunakan EST (UTC−5) pada bulan Januari → 07:00. Tokyo berada di UTC+9 → 21:00.</p><p><strong>Hasil:</strong> Satu momen yang ditampilkan sebagai <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> di kelima kota.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Konverter Tanggal Hijriah</a></li>
 <li><a href="../emi-calculator/">Kalkulator EMI & Pinjaman</a></li></ul></div>
 <div><h4>Alat Loona Lainnya</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Kompresor Gambar</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Asisten AI Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">Semua Alat Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/id/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/id/">Loona Kompresor Gambar</a></li>
+<li><a href="https://ai.loonaautomation.com/">Asisten AI Loona</a></li>
+<li><a href="https://loonaautomation.com/id/">Semua Alat Loona</a></li><li><a href="https://hours.loonaautomation.com/id/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/id/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/id/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Tentang</a></li>
 <li><a href="../contact.html">Kontak</a></li>
 <li><a href="../privacy-policy.html">Kebijakan Privasi</a></li>
 <li><a href="../terms.html">Ketentuan Penggunaan</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — sebuah <a href="https://loonaautomation.github.io/">Loona Automation</a> proyek. Kalkulator online gratis, tanpa pendaftaran.
+<div class="bar">© 2026 Loona Calculators — sebuah <a href="https://loonaautomation.com/id/">Loona Automation</a> proyek. Kalkulator online gratis, tanpa pendaftaran.
 Kontak: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
