@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Horloge mondiale — l’heure actuelle en direct dans 24 grandes villes | Loona Calculators">
 <meta name="twitter:description" content="Horloge mondiale gratuite en direct : l’heure et la date locales actuelles dans 24 grandes villes, dont Londres, New York, Dubaï, Karachi et Tokyo, mises à jour chaque seconde via les fuseaux horaires.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Horloge mondiale Loona","url":"https://calculators.loonaautomation.com/fr/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Horloge mondiale Loona","url":"https://calculators.loonaautomation.com/fr/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/fr/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment l’horloge mondiale reste-t-elle précise ?","acceptedAnswer":{"@type":"Answer","text":"Il lit l’horloge de votre appareil une fois par seconde et convertit cet instant dans le fuseau horaire IANA de chaque ville grâce à l’API Intl intégrée à votre navigateur. Les règles de fuseau horaire, y compris l’heure d’été, proviennent de la même base de données que celle utilisée par les systèmes d’exploitation."}},{"@type":"Question","name":"Pourquoi la date peut-elle être différente dans une autre ville ?","acceptedAnswer":{"@type":"Answer","text":"Parce que la frontière du jour se situe entre les villes : quand c’est le petit matin à Auckland, c’est encore l’après-midi précédent à Los Angeles. Chaque carte affiche donc la propre date de la ville ainsi que son heure."}},{"@type":"Question","name":"Est-ce la même chose que le convertisseur de fuseaux horaires de Loona Hours ?","acceptedAnswer":{"@type":"Answer","text":"Non. Cet outil convertit une heure choisie entre deux fuseaux. Cette page est un tableau en direct des heures actuelles dans 24 villes en un coup d’œil. Le calculateur de temps existant sur ce site ajoute et soustrait des durées — un travail encore différent."}},{"@type":"Question","name":"Et si un horaire semble faux ?","acceptedAnswer":{"@type":"Answer","text":"Vérifiez d’abord l’horloge de votre appareil — les conversions sont exactes, mais elles partent de l’instant actuel de votre appareil. Les navigateurs obtiennent les règles de fuseau horaire de votre système d’exploitation, donc gardez-le à jour."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/fr/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Calculateurs</span></div>
 <nav>
 <a href="../">Accueil</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/fr/">Loona Automation</a>
 <a href="../about.html">À propos</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Fonctionnement — la formule</h2>
 <p>Chaque carte convertit un instant — l’heure actuelle de votre appareil — dans un fuseau horaire à l’aide de l’outil intégré <strong>Intl.DateTimeFormat</strong> API et le nom de fuseau IANA (par exemple <em>Asia/Karachi</em>). Le décalage UTC affiché par chaque fuseau est celui que ce fuseau observe à cette date, donc les décalages d’été et d’hiver (heure d’été) sont appliqués automatiquement. <strong>Heure locale = instant UTC + le décalage du fuseau à cette date.</strong></p>
-<p>Vous convertissez plutôt un moment précis ? Le <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Convertisseur d’horodatage sur Loona Developer Tools</a> convertit les horodatages Unix en dates lisibles et inversement — ce site choisit délibérément de ne pas le dupliquer.</p>
+<p>Vous convertissez plutôt un moment précis ? Le <a href="https://loonaautomation.com/fr/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Convertisseur d’horodatage sur Loona Developer Tools</a> convertit les horodatages Unix en dates lisibles et inversement — ce site choisit délibérément de ne pas le dupliquer.</p>
 <h3>Exemple détaillé</h3><div class="exbox"><p><strong>Instant :</strong> 15 janv. 2026, 12:00:00 UTC.</p><p><strong>Étapes :</strong> Londres observe GMT (UTC+0) en janvier → 12:00. Karachi est à UTC+5 toute l’année → 17:00. Dubaï est à UTC+4 → 16:00. New York observe EST (UTC−5) en janvier → 07:00. Tokyo est à UTC+9 → 21:00.</p><p><strong>Résultat :</strong> Un même instant affiché comme <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> dans les cinq villes.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Convertisseur de dates hégiriennes</a></li>
 <li><a href="../emi-calculator/">Calculateur d’EMI et de prêt</a></li></ul></div>
 <div><h4>Plus d’outils Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Codes QR Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Compresseur d’images Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona Assistant IA</a></li>
-<li><a href="https://loonaautomation.github.io/">Tous les outils Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/fr/">Codes QR Loona</a></li>
+<li><a href="https://image.loonaautomation.com/fr/">Compresseur d’images Loona</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona Assistant IA</a></li>
+<li><a href="https://loonaautomation.com/fr/">Tous les outils Loona</a></li><li><a href="https://hours.loonaautomation.com/fr/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/fr/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/fr/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">À propos</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Politique de confidentialité</a></li>
 <li><a href="../terms.html">Conditions d’utilisation</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — un <a href="https://loonaautomation.github.io/">Loona Automation</a> projet. Calculateurs en ligne gratuits, sans inscription.
+<div class="bar">© 2026 Loona Calculators — un <a href="https://loonaautomation.com/fr/">Loona Automation</a> projet. Calculateurs en ligne gratuits, sans inscription.
 Contact : <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
