@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="विश्व घड़ी — 24 प्रमुख शहरों में वर्तमान समय लाइव | Loona Calculators">
 <meta name="twitter:description" content="मुफ़्त लाइव विश्व घड़ी: लंदन, न्यूयॉर्क, दुबई, कराची और टोक्यो समेत 24 प्रमुख शहरों में वर्तमान स्थानीय समय और तिथि, समय क्षेत्रों से हर सेकंड अद्यतन।">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona विश्व घड़ी","url":"https://calculators.loonaautomation.com/hi/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona ऑटोमेशन","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona विश्व घड़ी","url":"https://calculators.loonaautomation.com/hi/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona ऑटोमेशन","url":"https://loonaautomation.com/hi/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"विश्व घड़ी सटीक कैसे रहती है?","acceptedAnswer":{"@type":"Answer","text":"यह आपके डिवाइस की घड़ी को प्रति सेकंड एक बार पढ़ता है और उस क्षण को आपके ब्राउज़र में निर्मित Intl API उपयोग करके प्रत्येक शहर के IANA समय क्षेत्र में बदलता है। समय क्षेत्र नियम, दिन के उजाले की बचत समेत, उसी डेटाबेस से आते हैं जो ऑपरेटिंग सिस्टम उपयोग करते हैं।"}},{"@type":"Question","name":"तिथि दूसरे शहर में अलग क्यों हो सकती है?","acceptedAnswer":{"@type":"Answer","text":"क्योंकि दिन सीमा शहरों के बीच बैठती है: जब ऑकलैंड में सुबह जल्दी होती है तो लॉस एंजिल्स में अभी पिछली दोपहर होती है। इसलिए प्रत्येक कार्ड शहर की अपनी तिथि के साथ-साथ उसका समय भी दिखाता है।"}},{"@type":"Question","name":"क्या यह Loona Hours पर समय क्षेत्र कन्वर्टर के समान है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। वह टूल दो क्षेत्रों के बीच एक चुना समय बदलता है। यह पृष्ठ एक नज़र में 24 शहरों में वर्तमान समय का लाइव बोर्ड है। इस साइट पर मौजूद समय कैलकुलेटर अवधियाँ जोड़ता और घटाता है — फिर अलग कार्य।"}},{"@type":"Question","name":"अगर समय ग़लत लगे तो क्या होगा?","acceptedAnswer":{"@type":"Answer","text":"पहले अपने डिवाइस की घड़ी जांचें — रूपांतरण सटीक हैं, लेकिन वे आपके डिवाइस के वर्तमान क्षण से शुरू होते हैं। ब्राउज़र समय क्षेत्र नियम आपके ऑपरेटिंग सिस्टम से पाते हैं, इसलिए इसे अद्यतन रखें।"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona ऑटोमेशन",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hi/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>कैलकुलेटर</span></div>
 <nav>
 <a href="../">होम</a>
-<a href="https://loonaautomation.github.io/">Loona ऑटोमेशन</a>
+<a href="https://loonaautomation.com/hi/">Loona ऑटोमेशन</a>
 <a href="../about.html">हमारे बारे में</a>
 <a href="../contact.html">संपर्क</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>यह कैसे काम करता है — सूत्र</h2>
 <p>प्रत्येक कार्ड एक क्षण — आपके डिवाइस से वर्तमान समय — को अंतर्निहित के साथ समय क्षेत्र में बदलता है <strong>Intl.DateTimeFormat</strong> API और IANA ज़ोन नाम (उदाहरण के लिए <em>Asia/Karachi</em>)। प्रत्येक क्षेत्र द्वारा दिखाया गया UTC ऑफ़सेट वही है जो वह क्षेत्र उस तिथि को मानता है, इसलिए ग्रीष्म और शीतकालीन ऑफ़सेट (डेलाइट सेविंग) अपने आप लागू होते हैं। <strong>स्थानीय समय = UTC क्षण + उस तिथि पर क्षेत्र का ऑफ़सेट।</strong></p>
-<p>इसके बजाय विशिष्ट क्षण बदल रहे हैं? <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Loona Developer Tools पर टाइमस्टैम्प कन्वर्टर</a> Unix टाइमस्टैम्प को मानव तिथियों में और वापस बदलता है — यह साइट जानबूझकर इसे दोहराती नहीं।</p>
+<p>इसके बजाय विशिष्ट क्षण बदल रहे हैं? <a href="https://loonaautomation.com/hi/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Loona Developer Tools पर टाइमस्टैम्प कन्वर्टर</a> Unix टाइमस्टैम्प को मानव तिथियों में और वापस बदलता है — यह साइट जानबूझकर इसे दोहराती नहीं।</p>
 <h3>हल किया उदाहरण</h3><div class="exbox"><p><strong>क्षण:</strong> 15 Jan 2026, 12:00:00 UTC.</p><p><strong>चरण:</strong> London जनवरी में GMT (UTC+0) मनाता है → 12:00। Karachi पूरे वर्ष UTC+5 है → 17:00। Dubai UTC+4 है → 16:00। New York जनवरी में EST (UTC−5) मनाता है → 07:00। Tokyo UTC+9 है → 21:00।</p><p><strong>परिणाम:</strong> एक क्षण इस प्रकार दिखाया गया <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> पाँचों शहरों में।</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">हिजरी तिथि कन्वर्टर</a></li>
 <li><a href="../emi-calculator/">EMI & लोन कैलकुलेटर</a></li></ul></div>
 <div><h4>और Loona टूल</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR कोड</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona इमेज कंप्रेसर</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI सहायक</a></li>
-<li><a href="https://loonaautomation.github.io/">सभी Loona टूल</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/hi/">Loona QR कोड</a></li>
+<li><a href="https://image.loonaautomation.com/hi/">Loona इमेज कंप्रेसर</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI सहायक</a></li>
+<li><a href="https://loonaautomation.com/hi/">सभी Loona टूल</a></li><li><a href="https://hours.loonaautomation.com/hi/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/hi/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/hi/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona कैलकुलेटर</h4><ul>
 <li><a href="../about.html">हमारे बारे में</a></li>
 <li><a href="../contact.html">संपर्क</a></li>
 <li><a href="../privacy-policy.html">गोपनीयता नीति</a></li>
 <li><a href="../terms.html">उपयोग की शर्तें</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — एक <a href="https://loonaautomation.github.io/">Loona ऑटोमेशन</a> परियोजना। मुफ़्त ऑनलाइन कैलकुलेटर, कोई साइनअप नहीं।
+<div class="bar">© 2026 Loona Calculators — एक <a href="https://loonaautomation.com/hi/">Loona ऑटोमेशन</a> परियोजना। मुफ़्त ऑनलाइन कैलकुलेटर, कोई साइनअप नहीं।
 संपर्क: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
