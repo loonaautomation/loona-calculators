@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Maailmankello — Nykyinen aika 24 suuressa kaupungissa livenä | Loona Calculators">
 <meta name="twitter:description" content="Ilmainen live-maailmankello: nykyinen paikallinen aika ja päivämäärä 24 suuressa kaupungissa, mukaan lukien Lontoo, New York, Dubai, Karachi ja Tokio, päivittyen joka sekunti aikavyöhykkeiden mukaan.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Maailmankello","url":"https://calculators.loonaautomation.com/fi/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Maailmankello","url":"https://calculators.loonaautomation.com/fi/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/fi/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kuinka maailmankello pysyy tarkkana?","acceptedAnswer":{"@type":"Answer","text":"Se lukee laitteesi kelloa kerran sekunnissa ja muuntaa tuon hetken jokaisen kaupungin IANA-aikavyöhykkeeksi käyttäen selaimeesi sisäänrakennettua Intl API:a. Aikavyöhykesäännöt, mukaan lukien kesäaika, tulevat samasta tietokannasta, jota käyttöjärjestelmät käyttävät."}},{"@type":"Question","name":"Miksi päivämäärä voi olla erilainen toisessa kaupungissa?","acceptedAnswer":{"@type":"Answer","text":"Koska päivän raja sijaitsee kaupunkien välissä: kun Aucklandissa on varhainen aamu, Los Angelesissa on yhä edellinen iltapäivä. Jokainen kortti näyttää siksi kaupungin oman päivämäärän sekä sen kellonajan."}},{"@type":"Question","name":"Onko tämä sama kuin aikavyöhykemuunnin Loona Hoursissa?","acceptedAnswer":{"@type":"Answer","text":"Ei. Tuo työkalu muuntaa yhden valitun ajan kahden vyöhykkeen välillä. Tämä sivu on reaaliaikainen taulu nykyisistä ajoista 24 kaupungissa yhdellä silmäyksellä. Tämän sivuston olemassa oleva aikalaskuri lisää ja vähentää kestoja — taas eri työ."}},{"@type":"Question","name":"Entä jos aika näyttää väärältä?","acceptedAnswer":{"@type":"Answer","text":"Tarkista ensin laitteesi kello — muunnokset ovat tarkkoja, mutta ne lähtevät laitteesi nykyhetkestä. Selaimet saavat aikavyöhykesäännöt käyttöjärjestelmästäsi, joten pidä se ajan tasalla."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/fi/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Laskurit</span></div>
 <nav>
 <a href="../">Etusivu</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/fi/">Loona Automation</a>
 <a href="../about.html">Tietoa</a>
 <a href="../contact.html">Ota yhteyttä</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Kuinka se toimii — kaava</h2>
 <p>Jokainen kortti muuntaa yhden hetken — laitteesi nykyisen ajan — aikavyöhykkeeksi sisäänrakennetulla <strong>Intl.DateTimeFormat</strong> API ja IANA-vyöhykkeen nimi (esimerkiksi <em>Asia/Karachi</em>). Jokaisen vyöhykkeen näyttämä UTC-poikkeama on se, mitä vyöhyke noudattaa kyseisenä päivänä, joten kesä- ja talvipoikkeamat (kesäaika) sovelletaan automaattisesti. <strong>Paikallinen aika = UTC-hetki + vyöhykkeen siirtymä kyseisenä päivänä.</strong></p>
-<p>Muunnatko sen sijaan tietyn hetken? <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Aikaleimamuunnin Loona Developer Toolsissa</a> muuntaa Unix-aikaleimat ihmisen päivämääriksi ja takaisin — tämä sivusto ei tarkoituksella toista sitä.</p>
+<p>Muunnatko sen sijaan tietyn hetken? <a href="https://loonaautomation.com/fi/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Aikaleimamuunnin Loona Developer Toolsissa</a> muuntaa Unix-aikaleimat ihmisen päivämääriksi ja takaisin — tämä sivusto ei tarkoituksella toista sitä.</p>
 <h3>Laskettu esimerkki</h3><div class="exbox"><p><strong>Välitön:</strong> 15. tammikuuta 2026, 12:00:00 UTC.</p><p><strong>Vaiheet:</strong> Lontoo noudattaa GMT:tä (UTC+0) tammikuussa → 12:00. Karachi on UTC+5 ympäri vuoden → 17:00. Dubai on UTC+4 → 16:00. New York noudattaa EST:tä (UTC−5) tammikuussa → 07:00. Tokio on UTC+9 → 21:00.</p><p><strong>Tulos:</strong> Yksi hetki näytettynä muodossa <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> viiden kaupungin kesken.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Hijri-päivämäärämuunnin</a></li>
 <li><a href="../emi-calculator/">EMI- ja lainalaskuri</a></li></ul></div>
 <div><h4>Lisää Loona-työkaluja</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Kuvanpakkaaja</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI -avustaja</a></li>
-<li><a href="https://loonaautomation.github.io/">Kaikki Loona-työkalut</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/fi/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/fi/">Loona Kuvanpakkaaja</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI -avustaja</a></li>
+<li><a href="https://loonaautomation.com/fi/">Kaikki Loona-työkalut</a></li><li><a href="https://hours.loonaautomation.com/fi/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/fi/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/fi/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Tietoa</a></li>
 <li><a href="../contact.html">Ota yhteyttä</a></li>
 <li><a href="../privacy-policy.html">Tietosuojakäytäntö</a></li>
 <li><a href="../terms.html">Käyttöehdot</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — <a href="https://loonaautomation.github.io/">Loona Automation</a> projekti. Ilmaiset verkkolaskurit, ei rekisteröitymistä.
+<div class="bar">© 2026 Loona Calculators — <a href="https://loonaautomation.com/fi/">Loona Automation</a> projekti. Ilmaiset verkkolaskurit, ei rekisteröitymistä.
 Yhteys: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
