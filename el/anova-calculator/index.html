@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Υπολογιστής ANOVA Μίας Κατεύθυνσης — Στατιστικό F & Τιμή P από Δεδομένα Ομάδων | Loona">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής ANOVA μίας κατεύθυνσης: εισαγάγετε τους αριθμούς κάθε ομάδας στη δική του γραμμή για να πάρετε αθροίσματα τετραγώνων, στατιστικό F, βαθμούς ελευθερίας και τιμή p, με μέσους όρους ομάδων.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Υπολογιστής ANOVA Μονής Κατεύθυνσης Loona","url":"https://calculators.loonaautomation.com/el/anova-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Υπολογιστής ANOVA Μονής Κατεύθυνσης Loona","url":"https://calculators.loonaautomation.com/el/anova-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/el/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Γιατί να μην τρέξουμε απλώς πολλά t-tests?","acceptedAnswer":{"@type":"Answer","text":"Κάθε t-test φέρει τον δικό του κίνδυνο ψευδώς θετικού· τρεις ομάδες σημαίνουν τρεις ελέγχους και περίπου 14% ποσοστό οικογενειακού σφάλματος με α = 0.05 αντί για 5%. Η ANOVA το ελέγχει αυτό με έναν συνολικό έλεγχο πρώτα."}},{"@type":"Question","name":"Τι μου λέει μια σημαντική ANOVA — και τι δεν μου λέει?","acceptedAnswer":{"@type":"Answer","text":"Λέει ότι τουλάχιστον ένας μέσος όρος ομάδας διαφέρει από τους άλλους, αλλά όχι ποια ζεύγη διαφέρουν. Συνεχίστε με μετα-αναλύσεις (όπως το HSD του Tukey) για την ιστορία ανά ζεύγος."}},{"@type":"Question","name":"Τι υποθέσεις βρίσκονται από κάτω?","acceptedAnswer":{"@type":"Answer","text":"Ανεξάρτητες παρατηρήσεις, περίπου κανονικά δεδομένα εντός κάθε ομάδας, και παρόμοιες διακυμάνσεις μεταξύ ομάδων (ομοσκεδαστικότητα). Πολύ άνισες διασπορές ή βαριά ασυμμετρία απαιτούν εναλλακτικές όπως η ANOVA του Welch ή το Kruskal–Wallis."}},{"@type":"Question","name":"Τι είναι τα SS-μεταξύ και SS-εντός με απλά λόγια?","acceptedAnswer":{"@type":"Answer","text":"Το SS-within μετρά πόσο τα άτομα διασκορπίζονται γύρω από τον μέσο όρο της δικής τους ομάδας (θόρυβος). Το SS-between μετρά πόσο οι μέσοι όροι ομάδων διασκορπίζονται γύρω από τον μεγάλο μέσο όρο (σήμα, κλιμακωμένο με μέγεθος ομάδας). Το F είναι ο λόγος σήματος προς θόρυβο μετά προσαρμογή για βαθμούς ελευθερίας."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/el/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/el/">Loona Automation</a>
 <a href="../about.html">Σχετικά</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -175,17 +175,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Μετατροπέας Ημερομηνίας Hijri</a></li>
 <li><a href="../emi-calculator/">Υπολογιστής EMI & Δανείου</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Κωδικοί QR Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Συμπιεστής Εικόνων Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Βοηθός AI Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/el/">Κωδικοί QR Loona</a></li>
+<li><a href="https://image.loonaautomation.com/el/">Συμπιεστής Εικόνων Loona</a></li>
+<li><a href="https://ai.loonaautomation.com/">Βοηθός AI Loona</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li><li><a href="https://hours.loonaautomation.com/el/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/el/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/el/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Υπολογιστές Loona — ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν διαδικτυακοί υπολογιστές, χωρίς εγγραφή.
+<div class="bar">© 2026 Υπολογιστές Loona — ένα <a href="https://loonaautomation.com/el/">Loona Automation</a> έργο. Δωρεάν διαδικτυακοί υπολογιστές, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
