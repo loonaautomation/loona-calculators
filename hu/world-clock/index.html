@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Világóra — Aktuális idő 24 nagyvárosban, élőben | Loona Calculators">
 <meta name="twitter:description" content="Ingyenes élő világóra: az aktuális helyi idő és dátum 24 nagyvárosban, köztük Londonban, New Yorkban, Dubajban, Karacsiban és Tokióban, másodpercenként frissülve időzónák alapján.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Világ Óra","url":"https://calculators.loonaautomation.com/hu/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Világ Óra","url":"https://calculators.loonaautomation.com/hu/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hogyan marad pontos a világóra?","acceptedAnswer":{"@type":"Answer","text":"Másodpercenként egyszer olvassa az eszköze óráját, és azt a pillanatot minden város IANA-időzónájára alakítja a böngészőjébe épített Intl API segítségével. Az időzóna-szabályok, beleértve a nyári időszámítást, ugyanabból az adatbázisból származnak, amelyet az operációs rendszerek használnak."}},{"@type":"Question","name":"Miért lehet eltérő a dátum egy másik városban?","acceptedAnswer":{"@type":"Answer","text":"Mert a naphatár a városok között húzódik: amikor Aucklandben kora reggel van, Los Angelesben még az előző délután tart. Ezért minden kártya a város saját dátumát és idejét is megmutatja."}},{"@type":"Question","name":"Ez ugyanaz, mint a Loona Hours Időzóna-átváltója?","acceptedAnswer":{"@type":"Answer","text":"Nem. Az az eszköz egy kiválasztott időt vált át két zóna között. Ez az oldal egy élő tábla 24 város aktuális időivel egy pillantással. Az oldalon meglévő Időkalkulátor időtartamokat ad hozzá és von ki — megint más feladat."}},{"@type":"Question","name":"Mi van, ha egy időpont rossznak tűnik?","acceptedAnswer":{"@type":"Answer","text":"Először ellenőrizze az eszköze óráját — az átváltások pontosak, de az eszköze aktuális pillanatából indulnak ki. A böngészők az időzóna-szabályokat az operációs rendszertől kapják, ezért tartsa naprakészen."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Hogyan működik — a képlet</h2>
 <p>Minden kártya egyetlen időpontot vált át — az eszközéről mért aktuális időt — egy időzónába a beépített <strong>Intl.DateTimeFormat</strong> API és az IANA zónanév (például <em>Asia/Karachi</em>). Az egyes zónák által mutatott UTC-eltérés az, amelyet az adott zóna azon a napon alkalmaz, így a nyári és téli eltérések (nyári időszámítás) automatikusan érvényesülnek. <strong>Helyi idő = UTC-időpont + a zóna eltolása az adott dátumon.</strong></p>
-<p>Inkább egy konkrét időpontot vált át? A <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Időbélyeg-átváltó a Loona fejlesztői eszközei között</a> Unix időbélyegeket alakít át olvasható dátumokká és vissza — ez az oldal szándékosan nem ismétli meg.</p>
+<p>Inkább egy konkrét időpontot vált át? A <a href="https://loonaautomation.com/hu/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Időbélyeg-átváltó a Loona fejlesztői eszközei között</a> Unix időbélyegeket alakít át olvasható dátumokká és vissza — ez az oldal szándékosan nem ismétli meg.</p>
 <h3>Kidolgozott példa</h3><div class="exbox"><p><strong>Azonnali:</strong> 2026. január 15., 12:00:00 UTC.</p><p><strong>Lépések:</strong> London januárban a GMT-t (UTC+0) követi → 12:00. Karacsi egész évben UTC+5 → 17:00. Dubaj UTC+4 → 16:00. New York januárban az EST-t (UTC−5) követi → 07:00. Tokió UTC+9 → 21:00.</p><p><strong>Eredmény:</strong> Egy időpont így jelenik meg <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> az öt városon át.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Hidzsri dátumátváltó</a></li>
 <li><a href="../emi-calculator/">EMI- és hitelkalkulátor</a></li></ul></div>
 <div><h4>További Loona-eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Képtömörítő</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI-asszisztens</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/hu/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/hu/">Loona Képtömörítő</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI-asszisztens</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li><li><a href="https://hours.loonaautomation.com/hu/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/hu/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/hu/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — egy <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes online kalkulátorok, regisztráció nélkül.
+<div class="bar">© 2026 Loona Calculators — egy <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes online kalkulátorok, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
