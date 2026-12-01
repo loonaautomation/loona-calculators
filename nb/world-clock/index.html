@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Verdensklokke — Aktuell tid i 24 storbyer, direkte | Loona Calculators">
 <meta name="twitter:description" content="Gratis verdensklokke i sanntid: nåværende lokal tid og dato i 24 storbyer inkludert London, New York, Dubai, Karachi og Tokyo, oppdatert hvert sekund via tidssoner.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Verdensklokke","url":"https://calculators.loonaautomation.com/nb/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Verdensklokke","url":"https://calculators.loonaautomation.com/nb/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/nb/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvordan holder verdensuret seg nøyaktig?","acceptedAnswer":{"@type":"Answer","text":"Den leser enhetens klokke én gang per sekund og omregner det øyeblikket til hver bys IANA-tidssone ved hjelp av Intl API-et som er innebygd i nettleseren din. Tidssonereglene, inkludert sommertid, kommer fra den samme databasen operativsystemer bruker."}},{"@type":"Question","name":"Hvorfor kan datoen være en annen i en annen by?","acceptedAnswer":{"@type":"Answer","text":"Fordi datogrensen sitter mellom byer: når det er tidlig morgen i Auckland, er det fortsatt forrige ettermiddag i Los Angeles. Hvert kort viser derfor byens egen dato så vel som dens tid."}},{"@type":"Question","name":"Er dette det samme som Tidssoneomregneren på Loona Hours?","acceptedAnswer":{"@type":"Answer","text":"Nei. Det verktøyet regner om én valgt tid mellom to soner. Denne siden er en direkte tavle med nåværende tider i 24 byer på et øyeblikk. Den eksisterende tidskalkulatoren på dette nettstedet legger til og trekker fra varigheter — en helt annen jobb."}},{"@type":"Question","name":"Hva hvis en tid ser feil ut?","acceptedAnswer":{"@type":"Answer","text":"Sjekk enhetsklokken din først — konverteringene er nøyaktige, men de starter fra enhetens nåværende øyeblikk. Nettlesere får tidssoneregler fra operativsystemet ditt, så hold det oppdatert."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/nb/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Kalkulatorer</span></div>
 <nav>
 <a href="../">Hjem</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/nb/">Loona Automation</a>
 <a href="../about.html">Om</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Slik fungerer det — formelen</h2>
 <p>Hvert kort konverterer ett øyeblikk — nåværende tid fra enheten din — til en tidssone med den innebygde <strong>Intl.DateTimeFormat</strong> API og IANA-sonenavnet (for eksempel <em>Asia/Karachi</em>). UTC-forskyvningen som vises for hver sone, er den sonen har på den datoen, så sommer- og vinterforskyvninger (sommertid) brukes automatisk. <strong>Lokal tid = UTC-øyeblikk + sonens forskyvning på den datoen.</strong></p>
-<p>Regner du om et bestemt tidspunkt i stedet?  <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Tidsstempelomregner på Loona Developer Tools</a> konverterer Unix-tidsstempler til menneskelige datoer og tilbake — dette nettstedet dupliserer den bevisst ikke.</p>
+<p>Regner du om et bestemt tidspunkt i stedet?  <a href="https://loonaautomation.com/nb/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Tidsstempelomregner på Loona Developer Tools</a> konverterer Unix-tidsstempler til menneskelige datoer og tilbake — dette nettstedet dupliserer den bevisst ikke.</p>
 <h3>Gjennomregnet eksempel</h3><div class="exbox"><p><strong>Øyeblikkelig:</strong> 15. jan 2026, 12:00:00 UTC.</p><p><strong>Trinn:</strong> London bruker GMT (UTC+0) i januar → 12:00. Karachi er UTC+5 hele året → 17:00. Dubai er UTC+4 → 16:00. New York bruker EST (UTC−5) i januar → 07:00. Tokyo er UTC+9 → 21:00.</p><p><strong>Resultat:</strong> Ett øyeblikk vist som <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> på tvers av de fem byene.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Datokonverterer for hijri</a></li>
 <li><a href="../emi-calculator/">EMI- og lånekalkulator</a></li></ul></div>
 <div><h4>Flere Loona-verktøy</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR-koder</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI-assistent</a></li>
-<li><a href="https://loonaautomation.github.io/">Alle Loona-verktøy</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/nb/">Loona QR-koder</a></li>
+<li><a href="https://image.loonaautomation.com/nb/">Loona Image Compressor</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI-assistent</a></li>
+<li><a href="https://loonaautomation.com/nb/">Alle Loona-verktøy</a></li><li><a href="https://hours.loonaautomation.com/nb/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/nb/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/nb/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Om</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Personvernerklæring</a></li>
 <li><a href="../terms.html">Bruksvilkår</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.github.io/">Loona Automation</a> prosjekt. Gratis nettkalkulatorer, ingen registrering.
+<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.com/nb/">Loona Automation</a> prosjekt. Gratis nettkalkulatorer, ingen registrering.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
