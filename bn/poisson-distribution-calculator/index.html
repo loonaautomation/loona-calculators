@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="পোয়াসোঁ বিন্যাস ক্যালকুলেটর — ঘটনার জন্য P(X=k) ও ক্রমযোজিত সম্ভাবনা | Loona">
 <meta name="twitter:description" content="বিনামূল্যে Poisson বণ্টন ক্যালকুলেটর: গড় হার lambda দেওয়া থাকলে ঠিক kটি ঘটনা, সর্বোচ্চ kটি, বা কমপক্ষে kটি ঘটনার সম্ভাবনা। কল, আগমন, ত্রুটি ও বিরল ঘটনার জন্য।">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona পোয়াসোঁ বণ্টন ক্যালকুলেটর","url":"https://calculators.loonaautomation.com/bn/poisson-distribution-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona পোয়াসোঁ বণ্টন ক্যালকুলেটর","url":"https://calculators.loonaautomation.com/bn/poisson-distribution-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/bn/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Poisson মডেল কখন সঠিক?","acceptedAnswer":{"@type":"Answer","text":"যখন ঘটনাগুলো স্বাধীনভাবে মোটামুটি স্থির গড় হারে ঘটে এবং আপনি সেগুলো একটি নির্দিষ্ট সময়ে গণনা করেন — আগমন, কল, প্রতি পৃষ্ঠায় টাইপের ভুল, ক্ষয়ের গণনা। ঘটনাগুলো গুচ্ছাকারে ঘটলে বা হার ব্যাপকভাবে ওঠানামা করলে মডেলটি চরম মানগুলোকে কম করে দেখায়।"}},{"@type":"Question","name":"আমার পিরিয়ড বদলালে কী হবে?","acceptedAnswer":{"@type":"Answer","text":"সময়কাল অনুযায়ী λ-এর স্কেল ঠিক করুন: প্রতি ঘণ্টায় 3টি কল মানে প্রতি দুই ঘণ্টায় λ = 6 এবং প্রতি মিনিটে λ = 0.05। বিতরণটি শুধু আপনার বেছে নেওয়া সময়কালের হারটিই দেখে।"}},{"@type":"Question","name":"ক্রমবর্ধমান মানগুলো কীভাবে হিসাব করা হয়?","acceptedAnswer":{"@type":"Answer","text":"k পর্যন্ত P(X = i)-এর সঠিক পদগুলো যোগ করে — কোনো আসন্ন মান ছাড়াই — এবং P(X ≥ k) = 1 − P(X ≤ k − 1)।"}},{"@type":"Question","name":"একটি পয়সোঁ বণ্টনের গড় ও ভ্যারিয়েন্স কত?","acceptedAnswer":{"@type":"Answer","text":"দুটোই λ-এর সমান। এই সমতাটি বাস্তব তথ্যের ওপর একটি দ্রুত যাচাই: ভ্যারিয়েন্স যদি গড়ের অনেক উপরে থাকে (অতিবিচ্ছুরণ), তাহলে Poisson মানানসই নাও হতে পারে।"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/bn/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>ক্যালকুলেটরসমূহ</span></div>
 <nav>
 <a href="../">হোম</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/bn/">Loona Automation</a>
 <a href="../about.html">About</a>
 <a href="../contact.html">যোগাযোগ</a>
 </nav>
@@ -174,17 +174,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">হিজরি তারিখ কনভার্টার</a></li>
 <li><a href="../emi-calculator/">EMI ও ঋণ ক্যালকুলেটর</a></li></ul></div>
 <div><h4>আরও Loona টুল</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR কোড</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona ছবি সংকোচক</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI সহকারী</a></li>
-<li><a href="https://loonaautomation.github.io/">সব Loona Tools</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/bn/">Loona QR কোড</a></li>
+<li><a href="https://image.loonaautomation.com/bn/">Loona ছবি সংকোচক</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI সহকারী</a></li>
+<li><a href="https://loonaautomation.com/bn/">সব Loona Tools</a></li><li><a href="https://hours.loonaautomation.com/bn/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/bn/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/bn/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">About</a></li>
 <li><a href="../contact.html">যোগাযোগ</a></li>
 <li><a href="../privacy-policy.html">গোপনীয়তা নীতি</a></li>
 <li><a href="../terms.html">ব্যবহারের শর্তাবলি</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — একটি <a href="https://loonaautomation.github.io/">Loona Automation</a> প্রকল্প। ফ্রি অনলাইন ক্যালকুলেটর, সাইনআপ নেই।
+<div class="bar">© 2026 Loona Calculators — একটি <a href="https://loonaautomation.com/bn/">Loona Automation</a> প্রকল্প। ফ্রি অনলাইন ক্যালকুলেটর, সাইনআপ নেই।
 যোগাযোগ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
