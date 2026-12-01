@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="שעון עולמי — השעה הנוכחית ב־24 ערים מרכזיות, חי | מחשבוני Loona">
 <meta name="twitter:description" content="שעון עולם חי בחינם: השעה והתאריך המקומיים הנוכחיים ב־24 ערים מרכזיות ובהן לונדון, ניו יורק, דובאי, קראצ'י וטוקיו, מתעדכן מדי שנייה לפי אזורי זמן.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"שעון עולמי של Loona","url":"https://calculators.loonaautomation.com/he/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"שעון עולמי של Loona","url":"https://calculators.loonaautomation.com/he/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/he/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"איך שעון העולם נשאר מדויק?","acceptedAnswer":{"@type":"Answer","text":"הוא קורא את שעון המכשיר שלכם אחת לשנייה וממיר את אותו רגע לאזור הזמן IANA של כל עיר באמצעות Intl API המובנה בדפדפן שלכם. כללי אזור הזמן, כולל שעון קיץ, מגיעים מאותו מסד נתונים שמערכות הפעלה משתמשות בו."}},{"@type":"Question","name":"למה התאריך יכול להיות שונה בעיר אחרת?","acceptedAnswer":{"@type":"Answer","text":"כי גבול היום יושב בין ערים: כשמוקדם בבוקר באוקלנד עדיין אחר הצהריים של אתמול בלוס אנג'לס. כל כרטיס מציג לכן את התאריך של העיר עצמה וגם את השעה שלה."}},{"@type":"Question","name":"האם זה זהה לממיר אזורי הזמן שב־Loona Hours?","acceptedAnswer":{"@type":"Answer","text":"לא. הכלי ההוא ממיר זמן נבחר אחד בין שני אזורים. העמוד הזה הוא לוח חי של זמנים נוכחיים ב־24 ערים במבט אחד. מחשבון הזמן הקיים באתר הזה מחבר ומחסיר משכים — עבודה שונה שוב."}},{"@type":"Question","name":"מה אם שעה נראית שגויה?","acceptedAnswer":{"@type":"Answer","text":"בדקו תחילה את שעון המכשיר שלכם — ההמרות מדויקות, אבל הן מתחילות מהרגע הנוכחי של המכשיר שלכם. דפדפנים מקבלים את כללי אזור הזמן ממערכת ההפעלה שלכם, ולכן שמרו עליו מעודכן."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/he/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>מחשבונים</span></div>
 <nav>
 <a href="../">דף הבית</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/he/">Loona Automation</a>
 <a href="../about.html">אודות</a>
 <a href="../contact.html">צור קשר</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>איך זה עובד — הנוסחה</h2>
 <p>כל כרטיס ממיר רגע אחד — השעה הנוכחית מהמכשיר שלכם — לאזור זמן בעזרת ה <strong>Intl.DateTimeFormat</strong> API ושם האזור של IANA (לדוגמה <em>Asia/Karachi</em>). היסט ה־UTC שמציג כל אזור הוא ההיסט שאותו אזור מקיים בתאריך זה, לכן היסטי קיץ וחורף (שעון קיץ) מוחלים אוטומטית. <strong>שעון מקומי = רגע UTC + היסט האזור באותו תאריך.</strong></p>
-<p>ממירים דווקא רגע מסוים? ה <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">ממיר חותמות זמן ב־Loona Developer Tools</a> ממיר חותמות זמן של Unix לתאריכים קריאים ובחזרה — האתר הזה במתכוון אינו משכפל אותו.</p>
+<p>ממירים דווקא רגע מסוים? ה <a href="https://loonaautomation.com/he/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">ממיר חותמות זמן ב־Loona Developer Tools</a> ממיר חותמות זמן של Unix לתאריכים קריאים ובחזרה — האתר הזה במתכוון אינו משכפל אותו.</p>
 <h3>דוגמה פתורה</h3><div class="exbox"><p><strong>מיידי:</strong> 15 בינואר 2026, ‏12:00:00 UTC.</p><p><strong>שלבים:</strong> לונדון נוהגת לפי GMT (UTC+0) בינואר → 12:00. קראצ'י ב־UTC+5 כל השנה → 17:00. דובאי ב־UTC+4 → 16:00. ניו יורק נוהגת לפי EST (UTC−5) בינואר → 07:00. טוקיו ב־UTC+9 → 21:00.</p><p><strong>תוצאה:</strong> רגע אחד מוצג כ <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> על פני חמש הערים.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">ממיר תאריכים היג'רי</a></li>
 <li><a href="../emi-calculator/">מחשבון EMI והלוואות</a></li></ul></div>
 <div><h4>עוד כלים של Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">קודי QR של Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">מכווץ התמונות של Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">עוזר ה־AI של Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">כל כלי Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/he/">קודי QR של Loona</a></li>
+<li><a href="https://image.loonaautomation.com/he/">מכווץ התמונות של Loona</a></li>
+<li><a href="https://ai.loonaautomation.com/">עוזר ה־AI של Loona</a></li>
+<li><a href="https://loonaautomation.com/he/">כל כלי Loona</a></li><li><a href="https://hours.loonaautomation.com/he/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/he/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/he/">Loona Text Tools</a></li></ul></div>
 <div><h4>מחשבוני Loona</h4><ul>
 <li><a href="../about.html">אודות</a></li>
 <li><a href="../contact.html">צור קשר</a></li>
 <li><a href="../privacy-policy.html">מדיניות פרטיות</a></li>
 <li><a href="../terms.html">תנאי שימוש</a></li></ul></div>
 </div>
-<div class="bar">© 2026 מחשבוני Loona — <a href="https://loonaautomation.github.io/">Loona Automation</a> פרויקט. מחשבונים מקוונים בחינם, ללא הרשמה.
+<div class="bar">© 2026 מחשבוני Loona — <a href="https://loonaautomation.com/he/">Loona Automation</a> פרויקט. מחשבונים מקוונים בחינם, ללא הרשמה.
 צור קשר: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
