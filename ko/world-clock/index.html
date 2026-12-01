@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="세계 시계 — 24개 주요 도시의 현재 시간 라이브 | Loona Calculators">
 <meta name="twitter:description" content="무료 실시간 세계 시계: 런던, 뉴욕, 두바이, 카라치, 도쿄를 포함한 24개 주요 도시의 현재 현지 시간과 날짜, 시간대를 통해 매초 업데이트돼요.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 세계 시계","url":"https://calculators.loonaautomation.com/ko/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona 오토메이션","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 세계 시계","url":"https://calculators.loonaautomation.com/ko/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona 오토메이션","url":"https://loonaautomation.com/ko/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"세계 시계는 어떻게 정확하게 유지돼요?","acceptedAnswer":{"@type":"Answer","text":"그것은 기기의 시계를 초당 한 번 읽고 그 순간을 브라우저에 내장된 Intl API를 써서 각 도시의 IANA 시간대로 변환해요. 일광 절약을 포함한 시간대 규칙은 운영체제가 쓰는 같은 데이터베이스에서 나와요."}},{"@type":"Question","name":"왜 날짜는 다른 도시에서 다를 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"날짜 경계가 도시 사이에 있기 때문이에요: 오클랜드가 이른 아침일 때 로스앤젤레스는 아직 전날 오후예요. 그래서 각 카드는 도시의 시간과 함께 그 도시 자체 날짜도 보여줘요."}},{"@type":"Question","name":"이것은 Loona Hours의 시간대 변환기와 같은 것이에요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 그 도구는 두 구간 사이에서 선택한 시간 하나를 변환해요. 이 페이지는 한눈에 24개 도시의 현재 시간 실시간 보드예요. 이 사이트의 기존 시간 계산기는 기간을 더하고 빼요 — 또 다른 작업이에요."}},{"@type":"Question","name":"시간이 잘못돼 보이면요?","acceptedAnswer":{"@type":"Answer","text":"먼저 기기 시계를 확인하세요 — 변환은 정확하지만, 기기의 현재 순간에서 시작해요. 브라우저는 운영체제에서 시간대 규칙을 가져오니, 최신으로 유지하세요."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona 오토메이션",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ko/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>계산기</span></div>
 <nav>
 <a href="../">홈</a>
-<a href="https://loonaautomation.github.io/">Loona 오토메이션</a>
+<a href="https://loonaautomation.com/ko/">Loona 오토메이션</a>
 <a href="../about.html">정보</a>
 <a href="../contact.html">연락처</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>작동 원리 — 공식</h2>
 <p>모든 카드는 한 순간 — 기기의 현재 시간 — 을 내장된 것으로 시간대로 변환해요 <strong>Intl.DateTimeFormat</strong> API와 IANA 시간대 이름(예를 들어 <em>Asia/Karachi</em>). 각 시간대가 표시하는 UTC 오프셋은 그 날짜에 해당 시간대가 실제로 적용하는 값이라, 여름과 겨울 오프셋(일광 절약 시간)이 자동으로 적용돼요. <strong>현지 시간 = UTC 순간 + 그 날짜의 구간 오프셋.</strong></p>
-<p>특정 순간을 변환하나요? 다음의 <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Loona Developer Tools의 타임스탬프 변환기</a> Unix 타임스탬프를 인간 날짜로 변환하고 그 반대로 — 이 사이트는 의도적으로 그것을 복제하지 않아요.</p>
+<p>특정 순간을 변환하나요? 다음의 <a href="https://loonaautomation.com/ko/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Loona Developer Tools의 타임스탬프 변환기</a> Unix 타임스탬프를 인간 날짜로 변환하고 그 반대로 — 이 사이트는 의도적으로 그것을 복제하지 않아요.</p>
 <h3>작업 예시</h3><div class="exbox"><p><strong>즉시:</strong> 일월 15일 2026년, 12:00:00 UTC.</p><p><strong>단계:</strong> 런던은 일월에 GMT(UTC+0)를 지켜요 → 12:00. 카라치는 연중 UTC+5예요 → 17:00. 두바이는 UTC+4예요 → 16:00. 뉴욕은 일월에 EST(UTC−5)를 지켜요 → 07:00. 도쿄는 UTC+9예요 → 21:00.</p><p><strong>결과:</strong> 하나의 순간이 이렇게 표시돼요 <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> 다섯 도시 전체에 걸쳐.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">히즈리 날짜 변환기</a></li>
 <li><a href="../emi-calculator/">EMI & 대출 계산기</a></li></ul></div>
 <div><h4>더 많은 Loona 도구</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR 코드</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 이미지 압축 도구</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI 어시스턴트</a></li>
-<li><a href="https://loonaautomation.github.io/">모든 Loona 도구</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/ko/">Loona QR 코드</a></li>
+<li><a href="https://image.loonaautomation.com/ko/">Loona 이미지 압축 도구</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI 어시스턴트</a></li>
+<li><a href="https://loonaautomation.com/ko/">모든 Loona 도구</a></li><li><a href="https://hours.loonaautomation.com/ko/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/ko/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/ko/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona 계산기</h4><ul>
 <li><a href="../about.html">정보</a></li>
 <li><a href="../contact.html">연락처</a></li>
 <li><a href="../privacy-policy.html">개인정보 처리방침</a></li>
 <li><a href="../terms.html">이용 약관</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.github.io/">Loona 오토메이션</a> 프로젝트. 무료 온라인 계산기, 가입 없음.\n연락처: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
+<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.com/ko/">Loona 오토메이션</a> 프로젝트. 무료 온라인 계산기, 가입 없음.\n연락처: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
 
