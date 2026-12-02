@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Світовий годинник — поточний час у 24 великих містах наживо | Loona Calculators">
 <meta name="twitter:description" content="Безкоштовний світовий годинник наживо: поточний місцевий час і дата у 24 великих містах, зокрема в Лондоні, Нью-Йорку, Дубаї, Карачі та Токіо, оновлюється щосекунди за часовими поясами.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Світовий годинник","url":"https://calculators.loonaautomation.com/uk/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Світовий годинник","url":"https://calculators.loonaautomation.com/uk/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/uk/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як світовий годинник лишається точним?","acceptedAnswer":{"@type":"Answer","text":"Він зчитує годинник вашого пристрою раз на секунду і перетворює цю мить на часовий пояс IANA кожного міста, використовуючи API Intl, вбудований у ваш браузер. Правила часових поясів, включно з літнім часом, походять із тієї самої бази даних, яку використовують операційні системи."}},{"@type":"Question","name":"Чому дата може бути іншою в іншому місті?","acceptedAnswer":{"@type":"Answer","text":"Оскільки межа дня розташована між містами: коли в Окленді ранній ранок, у Лос-Анджелесі ще попередній день після полудня. Тож кожна картка показує власну дату міста, а також його час."}},{"@type":"Question","name":"Чи це той самий конвертер часових поясів, що й у Loona Hours?","acceptedAnswer":{"@type":"Answer","text":"Ні. Той інструмент перетворює один обраний час між двома зонами. Ця сторінка — жива дошка поточних часів у 24 містах одним поглядом. Наявний Калькулятор часу на цьому сайті додає та віднімає тривалості — знову інша робота."}},{"@type":"Question","name":"Що, якщо час виглядає неправильним?","acceptedAnswer":{"@type":"Answer","text":"Спочатку перевірте годинник вашого пристрою, — перетворення точні, але вони починаються з поточного моменту вашого пристрою. Браузери отримують правила часових поясів від вашої операційної системи, тож тримайте її оновленою."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/uk/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Калькулятори</span></div>
 <nav>
 <a href="../">Головна</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/uk/">Loona Automation</a>
 <a href="../about.html">Про нас</a>
 <a href="../contact.html">Контакт</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Як це працює — формула</h2>
 <p>Кожна картка конвертує одну мить — поточний час з вашого пристрою — у часовий пояс за допомогою вбудованого <strong>Intl.DateTimeFormat</strong> API та назву зони IANA (наприклад <em>Asia/Karachi</em>). Зміщення UTC, яке показує кожна зона, — це те, якого ця зона дотримується на вказану дату, тож літні й зимові зміщення (перехід на літній час) застосовуються автоматично. <strong>Місцевий час = момент UTC + зміщення зони на ту дату.</strong></p>
-<p>Перетворюєте натомість певний момент? Конвертер <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Конвертер позначок часу на Loona Developer Tools</a> перетворює часові мітки Unix на зрозумілі людині дати й назад — цей сайт свідомо його не дублює.</p>
+<p>Перетворюєте натомість певний момент? Конвертер <a href="https://loonaautomation.com/uk/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Конвертер позначок часу на Loona Developer Tools</a> перетворює часові мітки Unix на зрозумілі людині дати й назад — цей сайт свідомо його не дублює.</p>
 <h3>Розібраний приклад</h3><div class="exbox"><p><strong>Миттєво:</strong> 15 січня 2026, 12:00:00 UTC.</p><p><strong>Кроки:</strong> Лондон дотримується GMT (UTC+0) у січні → 12:00. Карачі на UTC+5 увесь рік → 17:00. Дубай на UTC+4 → 16:00. Нью-Йорк дотримується EST (UTC−5) у січні → 07:00. Токіо на UTC+9 → 21:00.</p><p><strong>Результат:</strong> Один момент, показаний як <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> по всіх п’яти містах.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Конвертер дат хіджри</a></li>
 <li><a href="../emi-calculator/">Калькулятор EMI та кредиту</a></li></ul></div>
 <div><h4>Більше інструментів Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI Assistant</a></li>
-<li><a href="https://loonaautomation.github.io/">Усі інструменти Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/uk/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/uk/">Loona Image Compressor</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI Assistant</a></li>
+<li><a href="https://loonaautomation.com/uk/">Усі інструменти Loona</a></li><li><a href="https://hours.loonaautomation.com/uk/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/uk/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/uk/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Про нас</a></li>
 <li><a href="../contact.html">Контакт</a></li>
 <li><a href="../privacy-policy.html">Політика конфіденційності</a></li>
 <li><a href="../terms.html">Умови використання</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — це <a href="https://loonaautomation.github.io/">Loona Automation</a> проєкт. Безкоштовні онлайн-калькулятори, без реєстрації.
+<div class="bar">© 2026 Loona Calculators — це <a href="https://loonaautomation.com/uk/">Loona Automation</a> проєкт. Безкоштовні онлайн-калькулятори, без реєстрації.
 Контакти: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
