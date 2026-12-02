@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Ceas mondial — Ora curentă în 24 de orașe mari, live | Loona Calculators">
 <meta name="twitter:description" content="Ceas mondial live gratuit: ora și data locală curentă în 24 de orașe mari, inclusiv Londra, New York, Dubai, Karachi și Tokyo, actualizate în fiecare secundă prin fusuri orare.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ceas mondial Loona","url":"https://calculators.loonaautomation.com/ro/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ceas mondial Loona","url":"https://calculators.loonaautomation.com/ro/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ro/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Cum rămâne precis ceasul mondial?","acceptedAnswer":{"@type":"Answer","text":"Citește ceasul dispozitivului dumneavoastră o dată pe secundă și convertește acel moment în fusul orar IANA al fiecărui oraș folosind API-ul Intl integrat în browserul dumneavoastră. Regulile fusurilor orare, inclusiv ora de vară, provin din aceeași bază de date pe care o folosesc sistemele de operare."}},{"@type":"Question","name":"De ce poate fi data diferită în alt oraș?","acceptedAnswer":{"@type":"Answer","text":"Deoarece limita zilei stă între orașe: când este dimineață devreme în Auckland, este încă după-amiaza precedentă în Los Angeles. Fiecare card arată deci data proprie a orașului, precum și ora sa."}},{"@type":"Question","name":"Este acesta același lucru cu Convertorul de fus orar de pe Loona Hours?","acceptedAnswer":{"@type":"Answer","text":"Nu. Acel instrument convertește o oră aleasă între două fusuri. Această pagină este un tablou live al orelor curente din 24 de orașe, dintr-o privire. Calculatorul de timp existent pe acest site adună și scade durate — o treabă din nou diferită."}},{"@type":"Question","name":"Ce se întâmplă dacă un timp pare greșit?","acceptedAnswer":{"@type":"Answer","text":"Verificați mai întâi ceasul dispozitivului — conversiile sunt exacte, dar pornesc de la momentul curent al dispozitivului dumneavoastră. Browserele primesc regulile de fus orar de la sistemul de operare, deci țineți-l actualizat."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ro/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Calculatoare</span></div>
 <nav>
 <a href="../">Acasă</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ro/">Loona Automation</a>
 <a href="../about.html">Despre</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Cum funcționează — formula</h2>
 <p>Fiecare card convertește un moment — ora curentă de pe dispozitivul dumneavoastră — într-un fus orar cu cel încorporat <strong>Intl.DateTimeFormat</strong> API și numele de zonă IANA (de exemplu <em>Asia/Karachi</em>). Decalajul UTC afișat de fiecare fus este cel observat de fusul respectiv la acea dată, așa că decalajele de vară și de iarnă (ora de vară) sunt aplicate automat. <strong>Ora locală = momentul UTC + decalajul zonei la acea dată.</strong></p>
-<p>Convertiți mai degrabă un moment anume? Convertorul <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Convertor de marcaj temporal pe Loona Developer Tools</a> convertește ștampilele de timp Unix în date umane și invers — acest site în mod deliberat nu îl dublează.</p>
+<p>Convertiți mai degrabă un moment anume? Convertorul <a href="https://loonaautomation.com/ro/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Convertor de marcaj temporal pe Loona Developer Tools</a> convertește ștampilele de timp Unix în date umane și invers — acest site în mod deliberat nu îl dublează.</p>
 <h3>Exemplu rezolvat</h3><div class="exbox"><p><strong>Instant:</strong> 15 ian. 2026, 12:00:00 UTC.</p><p><strong>Pași:</strong> Londra respectă GMT (UTC+0) în ianuarie → 12:00. Karachi este UTC+5 tot anul → 17:00. Dubai este UTC+4 → 16:00. New York respectă EST (UTC−5) în ianuarie → 07:00. Tokyo este UTC+9 → 21:00.</p><p><strong>Rezultat:</strong> Un moment afișat ca <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> în cele cinci orașe.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Convertor de date Hijri</a></li>
 <li><a href="../emi-calculator/">Calculator EMI și credite</a></li></ul></div>
 <div><h4>Mai multe instrumente Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Coduri QR Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Compresor de imagini Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Asistentul AI Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">Toate instrumentele Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/ro/">Coduri QR Loona</a></li>
+<li><a href="https://image.loonaautomation.com/ro/">Compresor de imagini Loona</a></li>
+<li><a href="https://ai.loonaautomation.com/">Asistentul AI Loona</a></li>
+<li><a href="https://loonaautomation.com/ro/">Toate instrumentele Loona</a></li><li><a href="https://hours.loonaautomation.com/ro/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/ro/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/ro/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Despre</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Politica de confidențialitate</a></li>
 <li><a href="../terms.html">Termeni de utilizare</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.github.io/">Loona Automation</a> proiect. Calculatoare online gratuite, fără înregistrare.
+<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.com/ro/">Loona Automation</a> proiect. Calculatoare online gratuite, fără înregistrare.
 Contact: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
