@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="世界时钟 — 24 个主要城市的当前时间实时 | Loona 计算器">
 <meta name="twitter:description" content="免费实时世界时钟：24 个主要城市（包括伦敦、纽约、迪拜、卡拉奇和东京）的当前当地时间和日期，通过时区每秒更新。">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 世界时钟","url":"https://calculators.loonaautomation.com/zh/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 世界时钟","url":"https://calculators.loonaautomation.com/zh/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"世界时钟如何保持准确？","acceptedAnswer":{"@type":"Answer","text":"它每秒读取一次您设备的时钟，并使用浏览器内置的 Intl API 将该时刻转换为每个城市的 IANA 时区。时区规则（包括夏令时）来自操作系统使用的同一数据库。"}},{"@type":"Question","name":"为什么另一个城市的日期可以不同？","acceptedAnswer":{"@type":"Answer","text":"因为日期边界位于城市之间：当 Auckland 是清晨时，Los Angeles 仍是前一天下午。因此每张卡片都显示该城市自己的日期以及其时间。"}},{"@type":"Question","name":"这与 Loona Hours 上的时区转换器相同吗？","acceptedAnswer":{"@type":"Answer","text":"不是。那个工具在两个时区之间转换一个选定的时间。本页是一眼看到 24 个城市当前时间的实时面板。本站现有的 Time Calculator 则加减时长——又是不同的工作。"}},{"@type":"Question","name":"如果时间看起来不对怎么办？","acceptedAnswer":{"@type":"Answer","text":"先检查你的设备时钟——换算是精确的，但起点是你设备当前时刻。浏览器从你的操作系统获取时区规则，因此请保持系统更新。"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>计算器</span></div>
 <nav>
 <a href="../">首页</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh/">Loona Automation</a>
 <a href="../about.html">关于</a>
 <a href="../contact.html">联系</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>工作原理 — 公式</h2>
 <p>每张卡片都将一个瞬间——来自您设备的当前时间——转换为一个时区，使用内置的 <strong>Intl.DateTimeFormat</strong> API 和 IANA 时区名称（例如 <em>Asia/Karachi</em>)。每个时区显示的 UTC 偏移量是该时区在该日期实际采用的偏移，因此夏令时和冬令时偏移（夏令时）会自动应用。 <strong>当地时间 = UTC 时刻 + 该时区在该日期的偏移。</strong></p>
-<p>想换算的是某个具体时刻？那么 <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Loona 开发者工具上的时间戳转换器</a> 将Unix时间戳转换为人类可读的日期并可反向转换——本站有意不重复提供该功能。</p>
+<p>想换算的是某个具体时刻？那么 <a href="https://loonaautomation.com/zh/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Loona 开发者工具上的时间戳转换器</a> 将Unix时间戳转换为人类可读的日期并可反向转换——本站有意不重复提供该功能。</p>
 <h3>示例</h3><div class="exbox"><p><strong>时刻：</strong> 2026 年一月 15 日，12:00:00 UTC。</p><p><strong>步骤：</strong> 伦敦一月实行 GMT（UTC+0）→ 12:00。卡拉奇全年为 UTC+5 → 17:00。迪拜为 UTC+4 → 16:00。纽约一月实行 EST（UTC−5）→ 07:00。东京为 UTC+9 → 21:00。</p><p><strong>结果：</strong> 一个时刻显示为 <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> 遍布五个城市。</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">伊斯兰历日期转换器</a></li>
 <li><a href="../emi-calculator/">EMI 与贷款计算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 图片压缩工具</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona AI 助手</a></li>
-<li><a href="https://loonaautomation.github.io/">所有 Loona 工具</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/zh/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/zh/">Loona 图片压缩工具</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona AI 助手</a></li>
+<li><a href="https://loonaautomation.com/zh/">所有 Loona 工具</a></li><li><a href="https://hours.loonaautomation.com/zh/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/zh/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/zh/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">关于</a></li>
 <li><a href="../contact.html">联系</a></li>
 <li><a href="../privacy-policy.html">隐私政策</a></li>
 <li><a href="../terms.html">使用条款</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators —— 一个 <a href="https://loonaautomation.github.io/">Loona Automation</a> 项目。免费在线计算器，无需注册。
+<div class="bar">© 2026 Loona Calculators —— 一个 <a href="https://loonaautomation.com/zh/">Loona Automation</a> 项目。免费在线计算器，无需注册。
 联系方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
