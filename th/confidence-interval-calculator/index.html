@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="เครื่องคำนวณช่วงความเชื่อมั่น — ค่าเฉลี่ย (z & t) และสัดส่วน | Loona Calculators">
 <meta name="twitter:description" content="เครื่องคำนวณช่วงความเชื่อมั่นฟรี: CI สำหรับค่าเฉลี่ยโดยทราบ sigma (z), โดยมี SD ตัวอย่าง (t), และสำหรับสัดส่วน ที่ความเชื่อมั่น 90%, 95% หรือ 99%">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณช่วงความเชื่อมั่น","url":"https://calculators.loonaautomation.com/th/confidence-interval-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณช่วงความเชื่อมั่น","url":"https://calculators.loonaautomation.com/th/confidence-interval-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"‘ความเชื่อมั่น 95%’ หมายถึงอะไรกันแน่?","acceptedAnswer":{"@type":"Answer","text":"หากทำขั้นตอนการสุ่มตัวอย่างเดิมซ้ำหลายครั้ง ประมาณ 95% ของช่วงที่สร้างด้วยวิธีนี้จะมีค่าที่แท้จริงอยู่ภายใน นี่คือข้อความเกี่ยวกับความน่าเชื่อถือระยะยาวของวิธีการ ไม่ใช่ความน่าจะเป็น 95% เกี่ยวกับช่วงเดียวนั้นในการตีความแบบ frequentist อย่างเข้มงวด"}},{"@type":"Question","name":"เมื่อใดควรใช้ t แทน z?","acceptedAnswer":{"@type":"Answer","text":"ใช้ t เมื่อ σ ไม่ทราบและถูกประมาณจากตัวอย่าง (กรณีปกติ) ค่าวิกฤต t ใหญ่กว่า z — โดยเฉพาะสำหรับตัวอย่างขนาดเล็ก — ซึ่งขยายช่วงให้กว้างขึ้นอย่างซื่อตรง เครื่องคำนวณนี้คำนวณค่าวิกฤต t ที่แน่นอนจากการแจกแจง t"}},{"@type":"Question","name":"ทำไมกลุ่มตัวอย่างที่ใหญ่ขึ้นจึงทำให้ช่วงแคบลง?","acceptedAnswer":{"@type":"Answer","text":"ขอบของความคลาดเคลื่อนหดลงตาม √n: การเพิ่มขนาดตัวอย่างเป็นสี่เท่าทำให้ขอบลดลงครึ่งหนึ่ง การเปลี่ยนจาก n = 100 เป็น n = 400 ในตัวอย่างโพลจะลดจาก ±9.6 จุดเหลือ ±4.8 จุด"}},{"@type":"Question","name":"ช่วงสัดส่วนใช้ได้ใกล้ 0% หรือ 100% หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"ช่วงมาตรฐาน (Wald) ที่ใช้ที่นี่อาจทำงานผิดปกติสำหรับตัวอย่างที่เล็กมากหรือสัดส่วนสุดขั้ว โปรดใช้ผลลัพธ์อย่างระมัดระวังเมื่อ np หรือ n(1−p) ต่ำกว่าประมาณ 10"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณ</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -177,17 +177,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">ตัวแปลงวันที่ฮิจเราะห์</a></li>
 <li><a href="../emi-calculator/">เครื่องคำนวณ EMI และสินเชื่อ</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona เครื่องมือบีบอัดรูปภาพ</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona ผู้ช่วย AI</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/th/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/th/">Loona เครื่องมือบีบอัดรูปภาพ</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona ผู้ช่วย AI</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li><li><a href="https://hours.loonaautomation.com/th/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/th/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/th/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">© 2026 เครื่องคำนวณ Loona — <a href="https://loonaautomation.github.io/">Loona Automation</a> โปรเจกต์ เครื่องคำนวณออนไลน์ฟรี ไม่ต้องสมัครสมาชิก
+<div class="bar">© 2026 เครื่องคำนวณ Loona — <a href="https://loonaautomation.com/th/">Loona Automation</a> โปรเจกต์ เครื่องคำนวณออนไลน์ฟรี ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
