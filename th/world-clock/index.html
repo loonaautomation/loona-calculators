@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="นาฬิกาโลก — เวลาปัจจุบันใน 24 เมืองใหญ่แบบสด | เครื่องคำนวณ Loona">
 <meta name="twitter:description" content="นาฬิกาโลกสดฟรี: เวลาและวันที่ท้องถิ่นปัจจุบันใน 24 เมืองใหญ่รวมถึงลอนดอน นิวยอร์ก ดูไบ การาจี และโตเกียว อัปเดตทุกวินาทีผ่านเขตเวลา">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona นาฬิกาโลก","url":"https://calculators.loonaautomation.com/th/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona นาฬิกาโลก","url":"https://calculators.loonaautomation.com/th/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"นาฬิกาโลกคงความแม่นยำได้อย่างไร?","acceptedAnswer":{"@type":"Answer","text":"มันอ่านนาฬิกาของอุปกรณ์ของคุณวินาทีละครั้งและแปลงช่วงเวลานั้นเป็นเขตเวลา IANA ของแต่ละเมืองโดยใช้ Intl API ที่สร้างไว้ในเบราว์เซอร์ของคุณ กฎเขตเวลา รวมถึงเวลาออมแสง มาจากฐานข้อมูลเดียวกับที่ระบบปฏิบัติการใช้"}},{"@type":"Question","name":"ทำไมวันที่จึงอาจต่างกันในอีกเมืองหนึ่ง?","acceptedAnswer":{"@type":"Answer","text":"เพราะเส้นแบ่งวันอยู่ระหว่างเมืองต่าง ๆ: เมื่อเป็นเวลาเช้าตรู่ในโอ๊คแลนด์ ยังเป็นช่วงบ่ายของวันก่อนหน้าในลอสแอนเจลิส การ์ดแต่ละใบจึงแสดงวันที่ของเมืองนั้นเองพร้อมกับเวลาของมัน"}},{"@type":"Question","name":"นี่เหมือนกับตัวแปลงเขตเวลาบน Loona Hours หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"ไม่ เครื่องมือนั้นแปลงเวลาที่เลือกหนึ่งเวลาระหว่างสองเขตเวลา หน้านี้เป็นบอร์ดแสดงเวลาปัจจุบันแบบสดของ 24 เมืองในพริบตา ส่วนเครื่องคำนวณเวลาที่มีอยู่บนเว็บไซต์นี้บวกและลบระยะเวลา — ซึ่งเป็นงานที่แตกต่างกันอีก"}},{"@type":"Question","name":"ถ้าเวลาดูผิดปกติจะเป็นอย่างไร?","acceptedAnswer":{"@type":"Answer","text":"ตรวจสอบนาฬิกาอุปกรณ์ของคุณก่อน — การแปลงแม่นยำ แต่เริ่มจากขณะปัจจุบันของอุปกรณ์ของคุณ เบราว์เซอร์รับกฎเขตเวลาจากระบบปฏิบัติการของคุณ ดังนั้นให้อัปเดตอยู่เสมอ"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณ</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>วิธีการทำงาน — สูตร</h2>
 <p>การ์ดทุกใบแปลงช่วงเวลาหนึ่ง — เวลาปัจจุบันจากอุปกรณ์ของคุณ — เป็นเขตเวลาด้วยฟีเจอร์ในตัว <strong>Intl.DateTimeFormat</strong> API และชื่อโซนของ IANA (ตัวอย่างเช่น <em>Asia/Karachi</em>) ค่าชดเชย UTC ที่แสดงโดยแต่ละเขตเวลาคือค่าที่เขตเวลานั้นใช้ในวันดังกล่าว ดังนั้นค่าชดเชยฤดูร้อนและฤดูหนาว (เวลาออมแสง) จะถูกนำมาใช้โดยอัตโนมัติ <strong>เวลาท้องถิ่น = ช่วงเวลา UTC + ค่าชดเชยของเขตในวันนั้น</strong></p>
-<p>กำลังแปลงช่วงเวลาเฉพาะแทนอยู่หรือเปล่า?  <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">ตัวแปลงเวลาประทับบน Loona Developer Tools</a> แปลงการประทับเวลา Unix เป็นวันที่ที่มนุษย์อ่านได้และย้อนกลับ — เว็บไซต์นี้จงใจไม่ทำซ้ำเครื่องมือนั้น</p>
+<p>กำลังแปลงช่วงเวลาเฉพาะแทนอยู่หรือเปล่า?  <a href="https://loonaautomation.com/th/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">ตัวแปลงเวลาประทับบน Loona Developer Tools</a> แปลงการประทับเวลา Unix เป็นวันที่ที่มนุษย์อ่านได้และย้อนกลับ — เว็บไซต์นี้จงใจไม่ทำซ้ำเครื่องมือนั้น</p>
 <h3>ตัวอย่างการคำนวณ</h3><div class="exbox"><p><strong>ทันที:</strong> 15 มกราคม 2026, 12:00:00 UTC</p><p><strong>ก้าว:</strong> ลอนดอนใช้ GMT (UTC+0) ในเดือนมกราคม → 12:00 การาจีเป็น UTC+5 ตลอดทั้งปี → 17:00 ดูไบเป็น UTC+4 → 16:00 นิวยอร์กใช้ EST (UTC−5) ในเดือนมกราคม → 07:00 โตเกียวเป็น UTC+9 → 21:00</p><p><strong>ผลลัพธ์:</strong> ช่วงเวลาหนึ่งแสดงเป็น <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> ครอบคลุมทั้งห้าเมือง</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">ตัวแปลงวันที่ฮิจเราะห์</a></li>
 <li><a href="../emi-calculator/">เครื่องคำนวณ EMI และสินเชื่อ</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona เครื่องมือบีบอัดรูปภาพ</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona ผู้ช่วย AI</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/th/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/th/">Loona เครื่องมือบีบอัดรูปภาพ</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona ผู้ช่วย AI</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li><li><a href="https://hours.loonaautomation.com/th/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/th/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/th/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">© 2026 เครื่องคำนวณ Loona — <a href="https://loonaautomation.github.io/">Loona Automation</a> โปรเจกต์ เครื่องคำนวณออนไลน์ฟรี ไม่ต้องสมัครสมาชิก
+<div class="bar">© 2026 เครื่องคำนวณ Loona — <a href="https://loonaautomation.com/th/">Loona Automation</a> โปรเจกต์ เครื่องคำนวณออนไลน์ฟรี ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
