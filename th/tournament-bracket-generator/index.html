@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="เครื่องมือสร้างสายการแข่งขัน — แพ้คัดออก มีการจัดอันดับมือวาง | เครื่องคำนวณ Loona">
 <meta name="twitter:description" content="เครื่องสร้างสายการแข่งขันฟรี: ใส่ผู้เข้าแข่งขัน รับสายการแข่งขันแบบแพ้คัดออกที่มีการจัดอันดับอย่างเหมาะสมพร้อมบายที่จัดการให้ — สำหรับอีสปอร์ต วันกีฬา หมากรุก และควิซ">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona โปรแกรมสร้างตารางสายการแข่งขัน","url":"https://calculators.loonaautomation.com/th/tournament-bracket-generator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona โปรแกรมสร้างตารางสายการแข่งขัน","url":"https://calculators.loonaautomation.com/th/tournament-bracket-generator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"การกำหนดค่าเริ่มต้น (seeding) คืออะไร อธิบายแบบง่าย ๆ?","acceptedAnswer":{"@type":"Answer","text":"การจัดอันดับผู้เข้าแข่งขันก่อนการจับฉลากเพื่อให้ผู้ที่แข็งแกร่งที่สุดกระจายออกจากกัน การวางตัววางที่เหมาะสมรับประกันว่าสองอันดับแรกจะไม่พบกันก่อนรอบชิงชนะเลิศ สี่อันดับแรกจะไม่พบกันก่อนรอบรองชนะเลิศ และอื่น ๆ — เป็นรางวัลของการมีอันดับสูง"}},{"@type":"Question","name":"การได้บายทำงานอย่างไร เมื่อมีผู้เข้าแข่งขัน เช่น 10 คน?","acceptedAnswer":{"@type":"Answer","text":"ตารางการแข่งขันปัดขึ้นเป็น 16 ช่อง ทำให้เหลือช่องว่าง 6 ช่อง ช่องว่างถูกวางตรงข้ามกับตัววางอันดับต้น ๆ ดังนั้นตัววาง 1–6 จะข้ามรอบที่ 1 (บาย) และผู้เข้าแข่งขันที่เหลือ 4 คนจะเล่นการแข่งขันรอบแรกเพียงอย่างเดียว: 7 พบ 10 และ 8 พบ 9 ภายใต้การจับคู่มาตรฐาน"}},{"@type":"Question","name":"แมตช์รอบแรกแสดงตามลำดับใด?","acceptedAnswer":{"@type":"Answer","text":"ตามลำดับสายการแข่งขัน — ลำดับที่ผู้ชนะผ่านเข้าสู่รอบถัดไป รูปแบบการจับคู่ (1 vs 16, 8 vs 9, 5 vs 12, 4 vs 13, 6 vs 11, 3 vs 14, 7 vs 10, 2 vs 15 สำหรับ 16 ช่อง) เป็นรูปแบบการจัดอันดับแบบเวียนเกิดมาตรฐานที่ผู้จัดการแข่งขันใช้"}},{"@type":"Question","name":"ฉันสามารถสับเปลี่ยนแทนการจัดมือวางได้หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"หากคุณต้องการการจับสลากแบบสุ่มแทนการจัดอันดับ ให้ระบุชื่อตามลำดับใดก็ได้ — หรือนำไปผ่านตัวสุ่มรายการก่อน แล้ววางลำดับที่สลับแล้วที่นี่เป็นรายการจัดอันดับ"}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณ</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -180,17 +180,17 @@ Seed 8</textarea></div>
 <li><a href="../hijri-date-converter/">ตัวแปลงวันที่ฮิจเราะห์</a></li>
 <li><a href="../emi-calculator/">เครื่องคำนวณ EMI และสินเชื่อ</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona เครื่องมือบีบอัดรูปภาพ</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Loona ผู้ช่วย AI</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/th/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/th/">Loona เครื่องมือบีบอัดรูปภาพ</a></li>
+<li><a href="https://ai.loonaautomation.com/">Loona ผู้ช่วย AI</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li><li><a href="https://hours.loonaautomation.com/th/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/th/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/th/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">© 2026 เครื่องคำนวณ Loona — <a href="https://loonaautomation.github.io/">Loona Automation</a> โปรเจกต์ เครื่องคำนวณออนไลน์ฟรี ไม่ต้องสมัครสมาชิก
+<div class="bar">© 2026 เครื่องคำนวณ Loona — <a href="https://loonaautomation.com/th/">Loona Automation</a> โปรเจกต์ เครื่องคำนวณออนไลน์ฟรี ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
