@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Đồng Hồ Thế Giới — Giờ Hiện Tại ở 24 Thành Phố Lớn Trực Tiếp | Loona Calculators">
 <meta name="twitter:description" content="Đồng hồ thế giới trực tiếp miễn phí: thời gian và ngày địa phương hiện tại ở 24 thành phố lớn bao gồm London, New York, Dubai, Karachi và Tokyo, cập nhật mỗi giây theo múi giờ.">
 <meta name="twitter:image" content="https://calculators.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Đồng hồ Thế giới Loona","url":"https://calculators.loonaautomation.com/vi/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Đồng hồ Thế giới Loona","url":"https://calculators.loonaautomation.com/vi/world-clock/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/vi/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Đồng hồ thế giới giữ được độ chính xác như thế nào?","acceptedAnswer":{"@type":"Answer","text":"Nó đọc đồng hồ của thiết bị của bạn mỗi giây một lần và chuyển thời điểm đó sang múi giờ IANA của mỗi thành phố bằng Intl API tích hợp trong trình duyệt của bạn. Các quy tắc múi giờ, kể cả giờ tiết kiệm ánh sáng ban ngày, đến từ cùng cơ sở dữ liệu mà các hệ điều hành dùng."}},{"@type":"Question","name":"Tại sao ngày có thể khác ở một thành phố khác?","acceptedAnswer":{"@type":"Answer","text":"Vì ranh giới ngày nằm giữa các thành phố: khi ở Auckland là sáng sớm thì ở Los Angeles vẫn là buổi chiều hôm trước. Do đó mỗi thẻ hiển thị ngày của chính thành phố đó cũng như giờ của nó."}},{"@type":"Question","name":"Đây có giống Bộ chuyển đổi Múi giờ trên Loona Hours không?","acceptedAnswer":{"@type":"Answer","text":"Không. Công cụ đó chuyển đổi một thời gian đã chọn giữa hai múi giờ. Trang này là một bảng trực tiếp các giờ hiện tại ở 24 thành phố trong nháy mắt. Máy tính Thời gian hiện có trên trang này cộng và trừ các khoảng thời gian — lại là một công việc khác."}},{"@type":"Question","name":"Nếu một thời gian trông sai thì sao?","acceptedAnswer":{"@type":"Answer","text":"Hãy kiểm tra đồng hồ thiết bị của bạn trước — các phép chuyển đổi là chính xác, nhưng chúng bắt đầu từ thời điểm hiện tại của thiết bị của bạn. Trình duyệt lấy quy tắc múi giờ từ hệ điều hành của bạn, vì vậy hãy luôn cập nhật nó."}}]}</script>
 <style>
 :root{--teal:#062e2a;--teal2:#0a423b;--gold:#d4af37;--gold2:#b8912a;--ink:#12211f;--mut:#5a6b68;--bg:#f6f8f7;--card:#fff;--line:#e2e9e7}
@@ -106,7 +106,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/vi/"
     },
     {
       "@type": "ListItem",
@@ -129,7 +129,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Máy tính</span></div>
 <nav>
 <a href="../">Trang chủ</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/vi/">Loona Automation</a>
 <a href="../about.html">Giới thiệu</a>
 <a href="../contact.html">Liên hệ</a>
 </nav>
@@ -147,7 +147,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 </div>
 <section class="txt" style="max-width:1080px;margin:0 auto;padding:0 16px"><h2>Cách hoạt động — công thức</h2>
 <p>Mỗi thẻ chuyển đổi một thời điểm — thời gian hiện tại từ thiết bị của bạn — thành một múi giờ với tính năng tích hợp <strong>Intl.DateTimeFormat</strong> API và tên vùng IANA (ví dụ <em>Asia/Karachi</em>). Độ lệch UTC mà mỗi múi giờ hiển thị là độ lệch múi giờ đó áp dụng vào ngày đó, vì vậy độ lệch mùa hè và mùa đông (giờ tiết kiệm ánh sáng ban ngày) được áp dụng tự động. <strong>Giờ địa phương = thời điểm UTC + độ lệch của múi giờ vào ngày đó.</strong></p>
-<p>Bạn muốn chuyển đổi một thời điểm cụ thể thay vào đó? <a href="https://loonaautomation.github.io/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Bộ chuyển đổi Dấu thời gian trên Loona Developer Tools</a> chuyển đổi dấu thời gian Unix thành ngày người đọc được và ngược lại — trang này cố ý không trùng lặp nó.</p>
+<p>Bạn muốn chuyển đổi một thời điểm cụ thể thay vào đó? <a href="https://loonaautomation.com/vi/loona-dev-tools/timestamp-converter/" target="_blank" rel="noopener">Bộ chuyển đổi Dấu thời gian trên Loona Developer Tools</a> chuyển đổi dấu thời gian Unix thành ngày người đọc được và ngược lại — trang này cố ý không trùng lặp nó.</p>
 <h3>Ví dụ đã làm</h3><div class="exbox"><p><strong>Tức thì:</strong> 15 tháng 1 năm 2026, 12:00:00 UTC.</p><p><strong>Các bước:</strong> London dùng GMT (UTC+0) vào tháng 1 → 12:00. Karachi ở UTC+5 quanh năm → 17:00. Dubai ở UTC+4 → 16:00. New York dùng EST (UTC−5) vào tháng 1 → 07:00. Tokyo ở UTC+9 → 21:00.</p><p><strong>Kết quả:</strong> Một thời điểm hiển thị dưới dạng <strong>12:00 / 17:00 / 16:00 / 07:00 / 21:00</strong> trên năm thành phố.</p></div>
 
 </section>
@@ -170,17 +170,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../hijri-date-converter/">Bộ chuyển đổi Ngày Hijri</a></li>
 <li><a href="../emi-calculator/">Máy tính EMI & Khoản vay</a></li></ul></div>
 <div><h4>Thêm Công cụ Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Công cụ Nén Ảnh Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-ai/">Trợ lý AI Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">Tất cả các Công cụ Loona</a></li></ul></div>
+<li><a href="https://qr.loonaautomation.com/vi/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/vi/">Công cụ Nén Ảnh Loona</a></li>
+<li><a href="https://ai.loonaautomation.com/">Trợ lý AI Loona</a></li>
+<li><a href="https://loonaautomation.com/vi/">Tất cả các Công cụ Loona</a></li><li><a href="https://hours.loonaautomation.com/vi/">Loona Hours — Hours &amp; Overtime Calculators</a></li><li><a href="https://salary.loonaautomation.com/vi/">Loona Salary &amp; Tax Calculators</a></li><li><a href="https://text.loonaautomation.com/vi/">Loona Text Tools</a></li></ul></div>
 <div><h4>Loona Calculators</h4><ul>
 <li><a href="../about.html">Giới thiệu</a></li>
 <li><a href="../contact.html">Liên hệ</a></li>
 <li><a href="../privacy-policy.html">Chính sách Quyền riêng tư</a></li>
 <li><a href="../terms.html">Điều khoản Sử dụng</a></li></ul></div>
 </div>
-<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.github.io/">Loona Automation</a> dự án. Các máy tính trực tuyến miễn phí, không đăng ký.
+<div class="bar">© 2026 Loona Calculators — a <a href="https://loonaautomation.com/vi/">Loona Automation</a> dự án. Các máy tính trực tuyến miễn phí, không đăng ký.
 Liên hệ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
